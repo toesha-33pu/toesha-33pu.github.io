@@ -1,183 +1,345 @@
 
 <!DOCTYPE html>
-<html lang="en">
+<html lang="bn">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Happy Birthday My Love ❤️</title>
+<title>শুভ জন্মদিন, আমার ভালোবাসা ❤️</title>
 
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;600&family=Dancing+Script:wght@500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@400;500;600;700&family=Hind+Siliguri:wght@400;500;600;700&family=Dancing+Script:wght@500;700&display=swap" rel="stylesheet">
 
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{font-family:Poppins,sans-serif;color:#674c51;background:#fff8f0}
-section{min-height:100vh;padding:65px 18px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
-h1,h2{font-family:"Playfair Display",serif}
-.script,.name,.caption,.signature{font-family:"Dancing Script",cursive}
-#home,#letter,#birthday,#final{background:linear-gradient(135deg,#fff8f3,#f4dfe4,#fff5e9)}
+body{
+  font-family:'Hind Siliguri','Noto Sans Bengali',sans-serif;
+  color:#674c51;background:#fff8f0;overflow-x:hidden
+}
+section{
+  min-height:100vh;padding:65px 18px;
+  display:flex;flex-direction:column;
+  align-items:center;justify-content:center;
+  text-align:center
+}
+h1,h2{font-family:'Hind Siliguri',sans-serif}
+.script,.name,.caption,.signature{
+  font-family:'Hind Siliguri',sans-serif
+}
+#home,#letter,#birthday,#final{
+  background:
+  radial-gradient(circle at 15% 20%,#f9dce0,transparent 35%),
+  linear-gradient(135deg,#fff8f3,#f4dfe4,#fff5e9)
+}
 #memories{background:linear-gradient(#fff8f3,#f9e9e9)}
-.card{max-width:700px;width:100%;padding:40px 24px;background:#ffffffbd;border:1px solid #dfc3b2;border-radius:8px;box-shadow:0 15px 45px #9e6b6b18}
-.eyebrow{font-size:11px;letter-spacing:4px;color:#c49a62;margin-bottom:18px}
-h1{font-size:clamp(38px,8vw,68px);color:#925d68;line-height:1.2}
-.name{font-size:clamp(32px,7vw,52px);color:#b66f7d;margin:18px 0}
-p{font-size:14px;line-height:2;margin:16px 0}
-.btn{display:inline-block;border:0;border-radius:30px;padding:13px 25px;margin-top:20px;background:linear-gradient(120deg,#b97883,#d69da3);color:white;text-decoration:none;cursor:pointer;font:inherit;font-size:13px}
+.card{
+  max-width:700px;width:100%;padding:40px 24px;
+  background:#ffffffbd;border:1px solid #dfc3b2;
+  border-radius:8px;box-shadow:0 15px 45px #9e6b6b18
+}
+.eyebrow{
+  font-size:13px;letter-spacing:1px;
+  color:#b18a53;margin-bottom:18px
+}
+h1{font-size:clamp(34px,8vw,62px);color:#925d68;line-height:1.4}
+.name{font-size:clamp(28px,7vw,45px);color:#b66f7d;margin:18px 0}
+p{font-size:16px;line-height:2.1;margin:16px 0}
 .heart{font-size:30px;margin:18px;animation:pulse 1.3s infinite}
 @keyframes pulse{50%{transform:scale(1.2)}}
-.gallery{width:100%;max-width:1000px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}
-.photo{padding:7px;background:white;border:1px solid #ead5d0;border-radius:8px;box-shadow:0 8px 20px #8b5d5d15}
-.photo img{display:block;width:100%;height:250px;object-fit:cover;border-radius:4px}
-.caption{padding:10px 2px;color:#a76d78;font-size:21px}
-.letter h2{font-family:"Dancing Script",cursive;color:#ae7380;font-size:38px}
-.signature{font-size:30px;color:#b16e7b;margin-top:25px}
+.btn{
+  display:inline-block;border:0;border-radius:30px;
+  padding:13px 24px;margin-top:20px;
+  background:linear-gradient(120deg,#b97883,#d69da3);
+  color:white;text-decoration:none;cursor:pointer;
+  font:inherit;font-size:15px;
+  box-shadow:0 8px 20px #b9788330
+}
+.btn:hover{transform:translateY(-2px)}
+.gallery{
+  width:100%;max-width:1000px;
+  display:grid;grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:15px
+}
+.photo{
+  padding:7px;background:white;border:1px solid #ead5d0;
+  border-radius:8px;box-shadow:0 8px 20px #8b5d5d15;
+  overflow:hidden
+}
+.photo img{
+  display:block;width:100%;height:250px;
+  object-fit:cover;border-radius:4px
+}
+.caption{padding:10px 2px;color:#a76d78;font-size:18px}
+.letter h2{
+  font-family:'Hind Siliguri',sans-serif;
+  color:#ae7380;font-size:32px;margin-bottom:20px
+}
+.signature{font-size:25px;color:#b16e7b;margin-top:25px}
 .cake-area{position:relative;width:210px;height:205px;margin:30px auto 15px}
-.cake{position:absolute;bottom:0;left:10px;width:190px;height:110px;border-radius:12px 12px 20px 20px;background:linear-gradient(#f7d5d1 0 45%,#d99096 46%);box-shadow:0 12px 20px #8c626225}
-.cake:before{content:"";position:absolute;top:-15px;width:100%;height:30px;background:#fff0e9;border-radius:50%}
-.cake:after{content:"♥  ♥  ♥";position:absolute;top:43px;width:100%;color:white;font-size:18px;letter-spacing:8px}
-.candle{position:absolute;bottom:108px;left:98px;width:15px;height:62px;background:repeating-linear-gradient(45deg,#fff0d8 0 7px,#d9a1a0 7px 12px);border-radius:4px;z-index:2}
-#flame{position:absolute;bottom:166px;left:91px;font-size:30px;z-index:3;animation:flicker .5s infinite alternate}
+.cake{
+  position:absolute;bottom:0;left:10px;width:190px;height:110px;
+  border-radius:12px 12px 20px 20px;
+  background:linear-gradient(#f7d5d1 0 45%,#d99096 46%);
+  box-shadow:0 12px 20px #8c626225
+}
+.cake:before{
+  content:"";position:absolute;top:-15px;width:100%;height:30px;
+  background:#fff0e9;border-radius:50%
+}
+.cake:after{
+  content:"♥  ♥  ♥";position:absolute;top:43px;
+  width:100%;color:white;font-size:18px;letter-spacing:8px
+}
+.candle{
+  position:absolute;bottom:108px;left:98px;width:15px;height:62px;
+  background:repeating-linear-gradient(45deg,#fff0d8 0 7px,#d9a1a0 7px 12px);
+  border-radius:4px;z-index:2
+}
+#flame{
+  position:absolute;bottom:166px;left:91px;
+  font-size:30px;z-index:3;animation:flicker .5s infinite alternate
+}
 @keyframes flicker{to{transform:rotate(8deg) scale(1.1)}}
 #message,#next{display:none}
-footer{text-align:center;padding:22px;background:#fff5ef;color:#a27b7e;font-size:12px}
-@media(max-width:650px){.gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.photo img{height:210px}.card{padding:32px 18px}}
-@media(max-width:370px){.gallery{grid-template-columns:1fr}.photo img{height:290px}}
+.floating-heart{
+  position:fixed;bottom:-30px;color:#cf8d99;
+  pointer-events:none;z-index:10;
+  animation:float 7s linear forwards
+}
+@keyframes float{
+  to{transform:translateY(-110vh) rotate(360deg);opacity:0}
+}
+footer{text-align:center;padding:22px;background:#fff5ef;color:#a27b7e;font-size:13px}
+@media(max-width:650px){
+  .gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+  .photo img{height:210px}
+  .card{padding:32px 18px}
+}
+@media(max-width:370px){
+  .gallery{grid-template-columns:1fr}
+  .photo img{height:290px}
+}
 </style>
 </head>
 
 <body>
 
+<!-- প্রথম পৃষ্ঠা -->
 <section id="home">
   <div class="card">
-    <div class="eyebrow">A SPECIAL DAY FOR SOMEONE SPECIAL</div>
-    <h1>Happy Birthday<br>My Love</h1>
+    <div class="eyebrow">আজকের দিনটি শুধু তোমার জন্য</div>
+    <h1>শুভ জন্মদিন<br>আমার ভালোবাসা</h1>
     <div class="heart">❤️</div>
-    <div class="name">Shahadat Hossain Topu</div>
-    <p>To the person who makes my world beautiful.<br>Today is all about celebrating you.</p>
-    <a class="btn" href="#memories">Explore Our Memories ♡</a>
+    <div class="name">শাহাদাত হোসেন টপু</div>
+    <p>
+      তুমি আমার পৃথিবীটাকে সুন্দর করে তুলেছ।<br>
+      আজকের এই বিশেষ দিনটি শুধু তোমার জন্য। 💗
+    </p>
+    <a class="btn" href="#memories">আমাদের স্মৃতিগুলো দেখো ♡</a>
   </div>
 </section>
 
+<!-- আমাদের স্মৃতি -->
 <section id="memories">
-  <div class="eyebrow">A LITTLE PIECE OF FOREVER</div>
-  <h1>Our Memories</h1>
-  <p>Every picture holds a story.<br>Every moment with you is special. ❤️</p>
+  <div class="eyebrow">আমাদের ভালোবাসার গল্প</div>
+  <h1>আমাদের স্মৃতিগুলো</h1>
+  <p>প্রতিটি ছবিতে লুকিয়ে আছে একটি গল্প।<br>তোমার সঙ্গে প্রতিটি মুহূর্ত আমার কাছে বিশেষ। ❤️</p>
 
   <div class="gallery">
-    <div class="photo"><img src="photo1.jpg" alt="Our memory 1"><div class="caption">My Favorite Person ♡</div></div>
-    <div class="photo"><img src="photo2.jpg" alt="Our memory 2"><div class="caption">Together Forever</div></div>
-    <div class="photo"><img src="photo3.jpg" alt="Our memory 3"><div class="caption">Beautiful Moments</div></div>
-    <div class="photo"><img src="photo4.jpg" alt="Our memory 4"><div class="caption">Our Special Day</div></div>
-    <div class="photo"><img src="photo5.jpg" alt="Our memory 5"><div class="caption">Little Happiness</div></div>
-    <div class="photo"><img src="photo6.jpg" alt="Our memory 6"><div class="caption">My Forever Love</div></div>
-    <div class="photo"><img src="photo7.jpg" alt="Our memory 7"><div class="caption">You & Me</div></div>
-    <div class="photo"><img src="photo8.jpg" alt="Our memory 8"><div class="caption">My Happy Place</div></div>
-    <div class="photo"><img src="photo9.jpg" alt="Our memory 9"><div class="caption">Forever Us ❤️</div></div>
+    <div class="photo"><img src="photo1.jpg" alt="আমাদের স্মৃতি ১"><div class="caption">আমার সবচেয়ে প্রিয় মানুষ ♡</div></div>
+    <div class="photo"><img src="photo2.jpg" alt="আমাদের স্মৃতি ২"><div class="caption">চিরকাল একসঙ্গে</div></div>
+    <div class="photo"><img src="photo3.jpg" alt="আমাদের স্মৃতি ৩"><div class="caption">সুন্দর কিছু মুহূর্ত</div></div>
+    <div class="photo"><img src="photo4.jpg" alt="আমাদের স্মৃতি ৪"><div class="caption">আমাদের বিশেষ দিন</div></div>
+    <div class="photo"><img src="photo5.jpg" alt="আমাদের স্মৃতি ৫"><div class="caption">ছোট ছোট সুখ</div></div>
+    <div class="photo"><img src="photo6.jpg" alt="আমাদের স্মৃতি ৬"><div class="caption">আমার চিরদিনের ভালোবাসা</div></div>
+    <div class="photo"><img src="photo7.jpg" alt="আমাদের স্মৃতি ৭"><div class="caption">শুধু তুমি আর আমি</div></div>
+    <div class="photo"><img src="photo8.jpg" alt="আমাদের স্মৃতি ৮"><div class="caption">তুমিই আমার শান্তি</div></div>
+    <div class="photo"><img src="photo9.jpg" alt="আমাদের স্মৃতি ৯"><div class="caption">চিরকাল আমরা ❤️</div></div>
   </div>
 
-  <a class="btn" href="#letter">A Letter For You 💌</a>
+  <a class="btn" href="#letter">তোমার জন্য একটি চিঠি 💌</a>
 </section>
 
+<!-- ভালোবাসার চিঠি -->
 <section id="letter">
   <div class="card letter">
-    <div class="eyebrow">WORDS FROM MY HEART</div>
-    <h2>To My Dearest Love,</h2>
-    <p>Happy Birthday, my love! ❤️</p>
-    <p>I don't know how to explain how much you mean to me. You are not just my favorite person, you are my peace, my happiness, and my forever.</p>
-    <p>Every moment with you becomes a beautiful memory. Even when distance keeps us apart, my heart is always right beside you.</p>
-    <p>I wish you endless happiness, good health, success and all the beautiful things life has to offer. May Allah protect you and fulfill all your dreams.</p>
-    <p>I want to celebrate every birthday with you, hold your hand through every season of life, and keep choosing you again and again.</p>
-    <p>You are my today, my tomorrow, and my forever. I love you more than words can ever express.</p>
-    <div class="signature">Forever Yours, Esha ❤️</div>
+    <div class="eyebrow">হৃদয়ের গভীর থেকে কিছু কথা</div>
+    <h2>আমার প্রিয়তম স্বামী,</h2>
+
+    <p>শুভ জন্মদিন, আমার ভালোবাসা! ❤️</p>
+
+    <p>
+      তোমাকে আমি কতটা ভালোবাসি, তা হয়তো কোনো শব্দ দিয়েই
+      পুরোপুরি বোঝাতে পারব না। তুমি শুধু আমার প্রিয় মানুষ নও,
+      তুমি আমার শান্তি, আমার সুখ, আমার ভরসা এবং আমার পুরো পৃথিবী।
+    </p>
+
+    <p>
+      তোমার সঙ্গে কাটানো প্রতিটি মুহূর্ত আমার কাছে অমূল্য।
+      দূরত্ব আমাদের দুজনকে আলাদা জায়গায় রাখলেও,
+      আমার হৃদয় সবসময় তোমার কাছেই থাকে।
+      প্রতিদিন তোমাকে কাছে পাওয়ার ইচ্ছেটা আরও বেড়ে যায়।
+    </p>
+
+    <p>
+      আজ তোমার জন্মদিনে আল্লাহর কাছে দোয়া করি,
+      তিনি যেন তোমাকে সুস্থ রাখেন, তোমার রিজিকে বরকত দেন,
+      তোমার সব ভালো স্বপ্ন পূরণ করেন এবং সব বিপদ থেকে রক্ষা করেন।
+      তোমার মুখের হাসিটা যেন কখনো মলিন না হয়।
+    </p>
+
+    <p>
+      আমি চাই তোমার জীবনের প্রতিটি জন্মদিনে তোমার পাশে থাকতে,
+      তোমার হাত ধরে জীবনের প্রতিটি পথ চলতে,
+      তোমার সুখে হাসতে এবং দুঃখে তোমার পাশে থাকতে।
+      জীবনের প্রতিটি দিন আমি তোমাকেই বেছে নিতে চাই।
+    </p>
+
+    <p>
+      তুমি আমার আজ, তুমি আমার আগামী, তুমিই আমার চিরদিনের ভালোবাসা।
+      দূরত্ব যতই হোক, আমার হৃদয়ে তোমার জায়গাটা সবসময় তোমারই থাকবে।
+      তোমাকে ভালোবাসি, আজও, আগামীকালও, সারাজীবন। ❤️
+    </p>
+
+    <div class="signature">ইতি, তোমার এশা ❤️</div>
   </div>
-  <a class="btn" href="#birthday">One More Surprise 🎂</a>
+
+  <a class="btn" href="#birthday">আরও একটি চমক দেখো 🎂</a>
 </section>
 
+<!-- জন্মদিনের কেক -->
 <section id="birthday">
-  <div class="eyebrow">MAKE A SPECIAL WISH</div>
-  <h1>A Birthday Wish For You</h1>
-  <p id="instruction">Close your eyes, make a wish,<br>and blow out the candle! ❤️</p>
+  <div class="eyebrow">একটি সুন্দর ইচ্ছা করো</div>
+  <h1>তোমার জন্মদিনের বিশেষ শুভকামনা</h1>
+
+  <p id="instruction">
+    চোখ বন্ধ করো, একটি ইচ্ছা করো,<br>
+    তারপর মোমবাতিটি নিভিয়ে দাও! ❤️
+  </p>
+
   <div class="cake-area">
     <div id="flame">🔥</div>
     <div class="candle"></div>
     <div class="cake"></div>
   </div>
-  <button class="btn" id="blowButton">🎂 Blow Out the Candle</button>
-  <p id="message" class="signature">✨ Your Wish Has Come True! ❤️</p>
-  <button class="btn" id="next">Continue To Your Surprise ❤️</button>
+
+  <button class="btn" id="blowButton">🎤 মাইক্রোফোন চালু করো</button>
+
+  <p id="message" class="signature">
+    ✨ তোমার সব ইচ্ছা পূরণ হোক! ❤️
+  </p>
+
+  <button class="btn" id="next">শেষের চমকটি দেখো ❤️</button>
 </section>
 
+<!-- শেষের শুভেচ্ছা -->
 <section id="final">
   <div class="card">
-    <div class="eyebrow">WITH ALL MY LOVE</div>
-    <h1>Happy Birthday<br>My Love! ❤️</h1>
-    <p>Shahadat Hossain Topu, may your smile never fade, may your dreams come true, and may every day bring you happiness.</p>
-    <p>No matter how many miles separate us, you will always have my heart. I can't wait to make many more beautiful memories together.</p>
-    <div class="signature">I Love You Forever! 💗</div>
+    <div class="eyebrow">আমার সমস্ত ভালোবাসা দিয়ে</div>
+    <h1>শুভ জন্মদিন<br>আমার ভালোবাসা! ❤️</h1>
+
+    <p>
+      শাহাদাত হোসেন টপু, তোমার মুখের হাসি
+      যেন কখনো হারিয়ে না যায়। তোমার প্রতিটি স্বপ্ন পূরণ হোক,
+      প্রতিটি দিন আনন্দে কাটুক এবং আল্লাহ তোমাকে সবসময়
+      ভালো রাখুন।
+    </p>
+
+    <p>
+      আমাদের মাঝে যত মাইলের দূরত্বই থাকুক,
+      আমার হৃদয় সবসময় তোমার। ইনশাআল্লাহ,
+      একসঙ্গে আরও অনেক সুন্দর স্মৃতি তৈরি করব।
+      তোমার সঙ্গে কাটানো প্রতিটি দিন আমার কাছে উপহার।
+    </p>
+
+    <div class="signature">তোমাকে ভালোবাসি, চিরকাল! 💗</div>
     <div class="heart">♡ ♡ ♡</div>
   </div>
 </section>
 
-<footer>Made With Love By Esha ❤️</footer>
+<footer>ভালোবাসা দিয়ে তৈরি, তোমার এশার পক্ষ থেকে ❤️</footer>
 
 <script>
 const flame = document.getElementById("flame");
 const button = document.getElementById("blowButton");
+let isBlown = false;
+
+function finishBirthday() {
+  if (isBlown) return;
+  isBlown = true;
+  flame.style.display = "none";
+  button.style.display = "none";
+
+  document.getElementById("instruction").textContent =
+    "আল্লাহ তোমার সব ভালো ইচ্ছা পূরণ করুন! 💕";
+
+  document.getElementById("message").style.display = "block";
+  document.getElementById("next").style.display = "inline-block";
+
+  for (let i = 0; i < 15; i++) {
+    setTimeout(createHeart, i * 150);
+  }
+}
 
 button.addEventListener("click", async () => {
   button.disabled = true;
-  button.textContent = "Listening for your wish... 💗";
+  button.textContent = "মাইক্রোফোন চালু হচ্ছে...";
 
   try {
     if (!navigator.mediaDevices?.getUserMedia) {
-      throw new Error("Microphone unavailable");
+      throw new Error("মাইক্রোফোন পাওয়া যাচ্ছে না");
     }
 
     const stream = await navigator.mediaDevices.getUserMedia({audio:true});
     const context = new (window.AudioContext || window.webkitAudioContext)();
+    await context.resume();
+
     const analyser = context.createAnalyser();
     analyser.fftSize = 2048;
     context.createMediaStreamSource(stream).connect(analyser);
+
     const data = new Uint8Array(analyser.fftSize);
     let started = 0;
 
     document.getElementById("instruction").textContent =
-      "Microphone ready! Blow towards your phone 💨";
+      "মাইক্রোফোন চালু হয়েছে! এবার ফুঁ দাও 💨";
+
+    button.textContent = "ফুঁ দাও! 💗";
 
     function listen() {
+      if (isBlown) return;
+
       analyser.getByteTimeDomainData(data);
       let sum = 0;
-      for (const n of data) sum += ((n-128)/128)**2;
-      const volume = Math.sqrt(sum/data.length);
+
+      for (const n of data) {
+        sum += ((n - 128) / 128) ** 2;
+      }
+
+      const volume = Math.sqrt(sum / data.length);
 
       if (volume > 0.055) {
         if (!started) started = Date.now();
-        if (Date.now()-started > 350) {
-          finish();
+
+        if (Date.now() - started > 350) {
+          finishBirthday();
+          stream.getTracks().forEach(t => t.stop());
+          context.close();
           return;
         }
       } else {
         started = 0;
       }
-      requestAnimationFrame(listen);
-    }
 
-    function finish() {
-      flame.style.display = "none";
-      document.getElementById("instruction").textContent =
-        "May all your dreams come true, my love! 💕";
-      document.getElementById("message").style.display = "block";
-      document.getElementById("next").style.display = "inline-block";
-      stream.getTracks().forEach(t => t.stop());
-      context.close();
+      requestAnimationFrame(listen);
     }
 
     listen();
   } catch (error) {
     button.disabled = false;
-    button.textContent = "Try Again 🎂";
+    button.textContent = "আবার চেষ্টা করো 🎤";
+
     document.getElementById("instruction").textContent =
-      "Allow microphone access, or try opening the website in Chrome.";
+      "মাইক্রোফোন ব্যবহারের অনুমতি দাও। না হলে বোতামে আবার চেষ্টা করো।";
   }
 });
 
@@ -187,19 +349,15 @@ document.getElementById("next").addEventListener("click", () => {
 
 function createHeart() {
   const heart = document.createElement("div");
+  heart.className = "floating-heart";
   heart.textContent = Math.random() > 0.5 ? "♥" : "♡";
-  heart.style.cssText =
-    "position:fixed;bottom:-30px;left:"+Math.random()*100+
-    "vw;color:#cf8d99;pointer-events:none;z-index:10;font-size:"+
-    (14+Math.random()*20)+"px;animation:float 7s linear forwards";
+  heart.style.left = Math.random() * 100 + "vw";
+  heart.style.fontSize = (14 + Math.random() * 20) + "px";
   document.body.appendChild(heart);
-  setTimeout(() => heart.remove(),7000);
+  setTimeout(() => heart.remove(), 7000);
 }
 
-const style = document.createElement("style");
-style.textContent = "@keyframes float{to{transform:translateY(-110vh) rotate(360deg);opacity:0}}";
-document.head.appendChild(style);
-setInterval(createHeart,900);
+setInterval(createHeart, 900);
 </script>
 
 </body>
