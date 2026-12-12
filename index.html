@@ -13,8 +13,6 @@
   --gold: #e8c56b;
   --light-gold: #ffe9a8;
   --cream: #fff4d6;
-  --dark: #090806;
-  --card: #17130d;
 }
 
 * {
@@ -23,21 +21,17 @@
   padding: 0;
 }
 
-html {
-  scroll-behavior: smooth;
-}
+html { scroll-behavior: smooth; }
 
 body {
-  background: radial-gradient(ellipse at top, #30220d 0%, #100d08 45%, #050505 100%);
+  background: radial-gradient(ellipse at top, #30220d, #100d08 50%, #050505);
   color: var(--cream);
   font-family: 'Hind Siliguri', sans-serif;
   overflow-x: hidden;
   min-height: 100vh;
 }
 
-button {
-  font-family: inherit;
-}
+button { font-family: inherit; }
 
 #fireworks {
   position: fixed;
@@ -48,15 +42,12 @@ button {
   pointer-events: none;
 }
 
-main {
-  position: relative;
-  z-index: 1;
-}
+main { position: relative; z-index: 1; }
 
 section {
   width: min(900px, 92%);
   margin: auto;
-  padding: 65px 0;
+  padding: 60px 0;
   text-align: center;
 }
 
@@ -66,55 +57,49 @@ section {
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  padding-top: 65px;
 }
 
 .eyebrow {
   color: var(--gold);
   letter-spacing: 4px;
   font-size: 12px;
-  text-transform: uppercase;
   margin-bottom: 18px;
 }
 
-h1 {
+h1, h2 {
   font-family: 'Dancing Script', cursive;
   color: var(--light-gold);
+  text-shadow: 0 0 25px #dca93b44;
+}
+
+h1 {
   font-size: clamp(43px, 9vw, 78px);
-  line-height: 1.15;
-  text-shadow: 0 0 25px #dca93b55;
+  line-height: 1.2;
   margin-bottom: 20px;
+}
+
+h2 {
+  font-size: clamp(35px, 7vw, 53px);
+  margin-bottom: 20px;
+}
+
+h3 { color: var(--gold); margin-bottom: 12px; }
+
+.gold { color: var(--gold); }
+
+.gold-line {
+  width: 120px;
+  height: 2px;
+  margin: 22px auto;
+  background: linear-gradient(90deg, transparent, var(--gold), transparent);
 }
 
 .subtitle {
   color: #f5e4bc;
   font-size: 17px;
   line-height: 1.9;
-  max-width: 650px;
-  margin: 0 auto 25px;
-}
-
-.gold {
-  color: var(--gold);
-}
-
-.gold-line {
-  width: 120px;
-  height: 2px;
-  margin: 25px auto;
-  background: linear-gradient(90deg, transparent, var(--gold), transparent);
-}
-
-h2 {
-  font-family: 'Dancing Script', cursive;
-  color: var(--light-gold);
-  font-size: clamp(34px, 6vw, 52px);
-  margin-bottom: 18px;
-}
-
-h3 {
-  color: var(--gold);
-  margin-bottom: 12px;
+  max-width: 660px;
+  margin: 0 auto 22px;
 }
 
 .panel {
@@ -138,7 +123,6 @@ h3 {
   font-weight: 700;
   cursor: pointer;
   transition: .25s;
-  box-shadow: 0 5px 20px #d5a12a22;
 }
 
 .btn:hover {
@@ -160,8 +144,8 @@ h3 {
 }
 
 .time-box {
-  width: 100px;
-  padding: 18px 8px;
+  width: 95px;
+  padding: 16px 8px;
   border: 1px solid #c8a34b88;
   border-radius: 15px;
   background: #1a140b;
@@ -169,15 +153,20 @@ h3 {
 
 .time-box strong {
   display: block;
-  font-size: 32px;
+  font-size: 30px;
   color: var(--light-gold);
 }
 
-.time-box span {
-  color: #d9c69a;
-  font-size: 13px;
+.time-box span { color: #d9c69a; font-size: 13px; }
+
+.note {
+  color: #e5d4ad;
+  font-size: 15px;
+  line-height: 1.9;
+  margin-top: 16px;
 }
 
+/* GOLDEN CAKE */
 .cake-area {
   margin: 30px auto 15px;
   position: relative;
@@ -189,8 +178,6 @@ h3 {
   display: flex;
   justify-content: center;
   gap: 18px;
-  position: relative;
-  z-index: 3;
   height: 64px;
   align-items: flex-end;
 }
@@ -199,9 +186,7 @@ h3 {
   width: 12px;
   height: 52px;
   border-radius: 5px 5px 2px 2px;
-  background: repeating-linear-gradient(
-    45deg, #f8e9bc 0 7px, #c49b43 7px 12px
-  );
+  background: repeating-linear-gradient(45deg, #f8e9bc 0 7px, #c49b43 7px 12px);
   position: relative;
 }
 
@@ -209,7 +194,7 @@ h3 {
   position: absolute;
   width: 17px;
   height: 25px;
-  background: radial-gradient(ellipse at 50% 70%, #fff9b6 0%, #ffc02f 42%, #ff6726 75%, transparent 78%);
+  background: radial-gradient(ellipse at 50% 70%, #fff9b6, #ffc02f 42%, #ff6726 75%, transparent 78%);
   border-radius: 50% 50% 40% 40%;
   top: -27px;
   left: -2px;
@@ -234,15 +219,14 @@ h3 {
   box-shadow: inset 0 5px 12px #fff5c7;
 }
 
-.cake-top .cake-title {
+.cake-title {
   font-family: 'Dancing Script', cursive;
   font-size: 24px;
   font-weight: 700;
   line-height: 1.3;
 }
 
-.cake-top .cake-name {
-  font-family: 'Hind Siliguri', sans-serif;
+.cake-name {
   font-size: 28px;
   font-weight: 700;
   margin-top: 4px;
@@ -253,7 +237,6 @@ h3 {
   background: linear-gradient(90deg, #86531c, #f4d17c, #a96e22);
   border-radius: 10px 10px 20px 20px;
   border-bottom: 7px solid #704419;
-  position: relative;
   margin-top: -1px;
 }
 
@@ -274,13 +257,7 @@ h3 {
   box-shadow: 0 8px 20px #0008;
 }
 
-.note {
-  color: #e5d4ad;
-  font-size: 15px;
-  line-height: 1.9;
-  margin-top: 16px;
-}
-
+/* LOVE LETTER */
 .letter {
   text-align: left;
   color: #f4e5c2;
@@ -297,6 +274,7 @@ h3 {
   margin-top: 20px;
 }
 
+/* SECRET MESSAGE */
 .secret-box {
   display: none;
   margin-top: 20px;
@@ -306,24 +284,19 @@ h3 {
   color: var(--light-gold);
   font-size: 18px;
   line-height: 1.9;
-  animation: appear .6s ease;
 }
 
-.secret-box.show {
-  display: block;
-}
+.secret-box.show { display: block; }
 
-@keyframes appear {
-  from { opacity: 0; transform: translateY(10px); }
-  to { opacity: 1; transform: translateY(0); }
-}
-
+/* PHOTO GALLERY */
 .gallery {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 13px;
   margin-top: 25px;
 }
+
+.photo-item { min-width: 0; }
 
 .gallery img {
   display: block;
@@ -347,19 +320,6 @@ h3 {
   margin-top: 7px;
 }
 
-.photo-item {
-  min-width: 0;
-}
-
-footer {
-  text-align: center;
-  padding: 35px 15px 45px;
-  color: #c9b58b;
-  line-height: 2;
-  position: relative;
-  z-index: 1;
-}
-
 .heart {
   position: fixed;
   bottom: -30px;
@@ -376,12 +336,21 @@ footer {
   to { transform: translateY(-110vh) rotate(35deg); opacity: 0; }
 }
 
+footer {
+  text-align: center;
+  padding: 35px 15px 45px;
+  color: #c9b58b;
+  line-height: 2;
+  position: relative;
+  z-index: 1;
+}
+
 @media (max-width: 600px) {
-  section { padding: 48px 0; }
+  section { padding: 45px 0; }
   .panel { padding: 23px 15px; }
-  .gallery { grid-template-columns: repeat(2, 1fr); gap: 10px; }
+  .gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
   .time-box { width: 72px; padding: 13px 5px; }
-  .time-box strong { font-size: 26px; }
+  .time-box strong { font-size: 25px; }
   .subtitle { font-size: 15px; }
 }
 </style>
@@ -391,105 +360,97 @@ footer {
 <canvas id="fireworks"></canvas>
 
 <main>
-  <!-- FIRST BIRTHDAY WISH -->
-  <section class="hero">
-    <div class="eyebrow">A Special Day • Just For You</div>
 
-    <h1>Happy Birthday,<br>My Dear Husband ❤️</h1>
+<!-- FIRST BIRTHDAY WISH -->
+<section class="hero">
+  <div class="eyebrow">A Special Day • Just For You</div>
+
+  <h1>Happy Birthday,<br>My Dear Husband ❤️</h1>
+
+  <div class="gold-line"></div>
+
+  <p class="subtitle">
+    আমার জীবনের সবচেয়ে প্রিয় মানুষটির জন্য
+    আজকের এই ছোট্ট আয়োজন। 💛<br>
+    তুমি আমার সুখের ঠিকানা, আমার ভালোবাসা,
+    আর আমার প্রতিদিনের সবচেয়ে সুন্দর অনুভূতি।
+  </p>
+
+  <p class="gold">৩ জানুয়ারি — তোমার বিশেষ দিন 🎂</p>
+
+  <div class="countdown">
+    <div class="time-box"><strong id="days">00</strong><span>দিন</span></div>
+    <div class="time-box"><strong id="hours">00</strong><span>ঘণ্টা</span></div>
+    <div class="time-box"><strong id="minutes">00</strong><span>মিনিট</span></div>
+    <div class="time-box"><strong id="seconds">00</strong><span>সেকেন্ড</span></div>
+  </div>
+
+  <p id="countdownMessage" class="note">তোমার বিশেষ দিনটির অপেক্ষায় আছি... ❤️</p>
+
+  <button class="btn" onclick="document.getElementById('birthdayCake').scrollIntoView({behavior:'smooth'})">
+    তোমার সারপ্রাইজ দেখো ✨
+  </button>
+</section>
+
+<!-- CAKE -->
+<section id="birthdayCake">
+  <h2>A Cake Full of Love 🎂</h2>
+  <p class="subtitle">তোমার জন্য ভালোবাসায় সাজানো ছোট্ট একটি কেক।</p>
+
+  <div class="panel">
+    <div class="cake-area">
+      <div class="candle-row">
+        <div class="candle"><div class="flame"></div></div>
+        <div class="candle"><div class="flame"></div></div>
+        <div class="candle"><div class="flame"></div></div>
+        <div class="candle"><div class="flame"></div></div>
+        <div class="candle"><div class="flame"></div></div>
+      </div>
+
+      <div class="cake-top">
+        <div class="cake-title">Happy Birthday<br>My Hubby ❤️</div>
+        <div class="cake-name">তপু</div>
+      </div>
+      <div class="cake-base"></div>
+      <div class="cake-plate"></div>
+    </div>
+
+    <p class="note" id="candleMessage">চোখ বন্ধ করে একটা ইচ্ছা করো, তারপর মোমবাতি নেভাও! 🥰</p>
+    <button class="btn" onclick="blowCandles()">💨 মোমবাতি নেভাও</button>
+    <button class="btn btn-outline" onclick="relightCandles()">🕯️ আবার জ্বালাও</button>
+    <br>
+    <button class="btn" onclick="playBirthdayMelody()">🎵 Birthday Melody</button>
+  </div>
+</section>
+
+<!-- MUSIC -->
+<section>
+  <h2>A Little Music for You 🎶</h2>
+
+  <div class="panel">
+    <p class="subtitle">তোমার জন্মদিনে ভালোবাসার সুরে ভরে উঠুক প্রতিটি মুহূর্ত। ❤️</p>
+
+    <button class="btn" onclick="playBirthdayMelody()">▶ Play Birthday Tune</button>
+    <button class="btn btn-outline" onclick="stopBirthdayMelody()">⏸ Stop Tune</button>
 
     <div class="gold-line"></div>
 
-    <p class="subtitle">
-      আমার জীবনের সবচেয়ে প্রিয় মানুষটির জন্য
-      আজকের এই ছোট্ট আয়োজন। 💛<br>
-      তুমি আমার সুখের ঠিকানা, আমার ভালোবাসা,
-      আর আমার প্রতিদিনের সবচেয়ে সুন্দর অনুভূতি।
-    </p>
+    <h3>Our Romantic Song 💕</h3>
+    <p class="note">তোমার পছন্দের গান romantic-song.mp3 নামে আপলোড করো।</p>
 
-    <p class="gold">৩ জানুয়ারি — তোমার বিশেষ দিন 🎂</p>
+    <audio controls preload="metadata" style="width:100%;margin-top:18px;">
+      <source src="romantic-song.mp3" type="audio/mpeg">
+      তোমার ব্রাউজার অডিও চালাতে পারছে না।
+    </audio>
+  </div>
+</section>
 
-    <div class="countdown" id="countdown">
-      <div class="time-box"><strong id="days">00</strong><span>দিন</span></div>
-      <div class="time-box"><strong id="hours">00</strong><span>ঘণ্টা</span></div>
-      <div class="time-box"><strong id="minutes">00</strong><span>মিনিট</span></div>
-      <div class="time-box"><strong id="seconds">00</strong><span>সেকেন্ড</span></div>
-    </div>
+<!-- LOVE LETTER -->
+<section>
+  <h2>A Letter from My Heart 💌</h2>
 
-    <p id="countdownMessage" class="note">
-      তোমার বিশেষ দিনটির অপেক্ষায় আছি... ❤️
-    </p>
-
-    <button class="btn" onclick="document.getElementById('birthdayCake').scrollIntoView({behavior:'smooth'})">
-      তোমার সারপ্রাইজ দেখো ✨
-    </button>
-  </section>
-
-  <!-- BIRTHDAY CAKE -->
-  <section id="birthdayCake">
-    <h2>A Cake Full of Love 🎂</h2>
-    <p class="subtitle">তোমার জন্য ভালোবাসায় সাজানো ছোট্ট একটি কেক।</p>
-
-    <div class="panel">
-      <div class="cake-area">
-        <div class="candle-row" id="candleRow">
-          <div class="candle"><div class="flame"></div></div>
-          <div class="candle"><div class="flame"></div></div>
-          <div class="candle"><div class="flame"></div></div>
-          <div class="candle"><div class="flame"></div></div>
-          <div class="candle"><div class="flame"></div></div>
-        </div>
-
-        <div class="cake-top">
-          <div class="cake-title">Happy Birthday<br>My Hubby ❤️</div>
-          <div class="cake-name">তপু</div>
-        </div>
-        <div class="cake-base"></div>
-        <div class="cake-plate"></div>
-      </div>
-
-      <p class="note" id="candleMessage">
-        চোখ বন্ধ করে একটা ইচ্ছা করো, তারপর মোমবাতি নেভাও! 🥰
-      </p>
-
-      <button class="btn" onclick="blowCandles()">💨 মোমবাতি নেভাও</button>
-      <button class="btn btn-outline" onclick="relightCandles()">🕯️ আবার জ্বালাও</button>
-      <br>
-      <button class="btn" onclick="playBirthdayMelody()">🎵 Birthday Melody</button>
-    </div>
-  </section>
-
-  <!-- ROMANTIC MUSIC -->
-  <section id="music">
-    <h2>A Little Music for You 🎶</h2>
-    <div class="panel">
-      <p class="subtitle">
-        তোমার জন্মদিনে ভালোবাসার সুরে ভরে উঠুক প্রতিটি মুহূর্ত। ❤️
-      </p>
-
-      <button class="btn" onclick="playBirthdayMelody()">▶ Play Birthday Tune</button>
-      <button class="btn btn-outline" onclick="stopBirthdayMelody()">⏸ Stop Tune</button>
-
-      <div class="gold-line"></div>
-
-      <h3>Our Romantic Song 💕</h3>
-      <p class="note">
-        নিজের পছন্দের romantic song-টি নিচের ফাইলে রাখলে এখানে চালাতে পারবে।
-      </p>
-
-      <audio id="romanticSong" controls preload="metadata" style="width:100%; margin-top:18px;">
-        <source src="romantic-song.mp3" type="audio/mpeg">
-        তোমার ব্রাউজার অডিও চালাতে পারছে না।
-      </audio>
-      <p class="note">ফাইলের নাম ঠিক রাখবে: romantic-song.mp3</p>
-    </div>
-  </section>
-
-  <!-- LOVE LETTER -->
-  <section id="letter">
-    <h2>A Letter from My Heart 💌</h2>
-
-    <div class="panel">
-      <div class="letter">আমার প্রিয় মানুষ,
+  <div class="panel">
+    <div class="letter">আমার প্রিয় মানুষ,
 
 আজকের দিনটা আমার কাছে অনেক বিশেষ, কারণ এই দিনেই পৃথিবীতে এসেছিলে তুমি। তোমাকে জীবনসঙ্গী হিসেবে পাওয়া আমার জীবনের সবচেয়ে সুন্দর উপহারগুলোর একটি।
 
@@ -501,123 +462,119 @@ footer {
 
 শুভ জন্মদিন, আমার মনের মানুষ। তুমি আমার জীবনের গল্পের সবচেয়ে প্রিয় অধ্যায়। ❤️</div>
 
-      <div class="signature">ইতি, তোমার এশা ❤️</div>
+    <div class="signature">ইতি, তোমার এশা ❤️</div>
+  </div>
+</section>
+
+<!-- SECRET MESSAGE -->
+<section>
+  <h2>A Secret Just for You 🤫</h2>
+
+  <div class="panel">
+    <p class="subtitle">তোমার জন্য একটা বিশেষ কথা আছে, যেটা শুধু তোমাকেই বলতে চাই...</p>
+
+    <button class="btn" id="secretButton" onclick="revealSecret()">Open My Secret ❤️</button>
+
+    <div class="secret-box" id="secretMessage">
+      তুমি শুধু আমার স্বামী নও, তুমি আমার সবচেয়ে আপন মানুষ,
+      আমার শান্তি, আমার ভরসা আর আমার ঘর। 💛
+
+      <br><br>
+
+      পৃথিবী যতই বদলে যাক, আমার দোয়া আর ভালোবাসায়
+      তোমার জন্য জায়গাটা সবসময় একই থাকবে।
+
+      <br><br>
+
+      I would choose you, again and again. ❤️
     </div>
-  </section>
+  </div>
+</section>
 
-  <!-- SECRET MESSAGE -->
-  <section id="secret">
-    <h2>A Secret Just for You 🤫</h2>
+<!-- PHOTO GALLERY -->
+<section>
+  <h2>Our Beautiful Memories 📸</h2>
 
-    <div class="panel">
-      <p class="subtitle">
-        তোমার জন্য এমন একটা কথা আছে, যেটা শুধু তোমাকেই বলতে চাই...
-      </p>
+  <p class="subtitle">
+    আমাদের একসঙ্গে কাটানো সুন্দর মুহূর্তগুলোই আমার সবচেয়ে প্রিয় স্মৃতি।
+  </p>
 
-      <button class="btn" id="secretButton" onclick="revealSecret()">
-        Open My Secret ❤️
-      </button>
-
-      <div class="secret-box" id="secretMessage">
-        তুমি শুধু আমার স্বামী নও, তুমি আমার সবচেয়ে আপন মানুষ,
-        আমার শান্তি, আমার ভরসা আর আমার ঘর। 💛
-
-        <br><br>
-
-        পৃথিবী যতই বদলে যাক, আমার দোয়া আর ভালোবাসায়
-        তোমার জন্য জায়গাটা সবসময় একই থাকবে।
-
-        <br><br>
-
-        I would choose you, again and again. ❤️
-      </div>
+  <div class="gallery">
+    <div class="photo-item">
+      <img src="photo1.jpg" alt="Our memory 1" loading="lazy">
+      <p class="photo-caption">আমাদের সুন্দর মুহূর্ত ❤️</p>
     </div>
-  </section>
 
-  <!-- PHOTO GALLERY -->
-  <section id="memories">
-    <h2>Our Beautiful Memories 📸</h2>
+    <div class="photo-item">
+      <img src="photo2.jpg" alt="Our memory 2" loading="lazy">
+      <p class="photo-caption">তোমার সঙ্গে 💛</p>
+    </div>
+
+    <div class="photo-item">
+      <img src="photo3.jpg" alt="Our memory 3" loading="lazy">
+      <p class="photo-caption">ভালোবাসার স্মৃতি ✨</p>
+    </div>
+
+    <div class="photo-item">
+      <img src="photo4.jpg" alt="Our memory 4" loading="lazy">
+      <p class="photo-caption">তুমি আর আমি 🥰</p>
+    </div>
+
+    <div class="photo-item">
+      <img src="photo5.jpg" alt="Our memory 5" loading="lazy">
+      <p class="photo-caption">একসঙ্গে পথচলা 💕</p>
+    </div>
+
+    <div class="photo-item">
+      <img src="photo6.jpg" alt="Our memory 6" loading="lazy">
+      <p class="photo-caption">মনের মতো মানুষ ❤️</p>
+    </div>
+
+    <div class="photo-item">
+      <img src="photo7.jpg" alt="Our memory 7" loading="lazy">
+      <p class="photo-caption">আরও অনেক স্মৃতি 💫</p>
+    </div>
+
+    <div class="photo-item">
+      <img src="photo8.jpg" alt="Our memory 8" loading="lazy">
+      <p class="photo-caption">আমাদের ছোট্ট পৃথিবী 💛</p>
+    </div>
+
+    <div class="photo-item">
+      <img src="photo9.jpg" alt="Our memory 9" loading="lazy">
+      <p class="photo-caption">চিরদিনের ভালোবাসা ♾️</p>
+    </div>
+  </div>
+
+  <p class="note">
+    ছবির নাম কোডের সঙ্গে মিলিয়ে রাখবে। যেমন photo1.jpg, photo2.jpg ইত্যাদি।
+  </p>
+</section>
+
+<!-- FINAL WISH -->
+<section>
+  <div class="panel">
+    <h2>Forever & Always ❤️</h2>
 
     <p class="subtitle">
-      আমাদের একসঙ্গে কাটানো সুন্দর মুহূর্তগুলোই আমার সবচেয়ে প্রিয় স্মৃতি।
+      Happy Birthday, My Dear Husband! 💛<br>
+      তোমার জীবনের প্রতিটি দিন আনন্দে ভরে উঠুক।
+      আমাদের ভালোবাসা আরও গভীর হোক, আর একসঙ্গে কাটানো
+      প্রতিটি মুহূর্ত হয়ে উঠুক নতুন একটি সুন্দর স্মৃতি।
     </p>
 
-    <div class="gallery">
-      <div class="photo-item">
-        <img src="images/photo1.jpg" alt="Our memory 1" loading="lazy">
-        <p class="photo-caption">আমাদের সুন্দর মুহূর্ত ❤️</p>
-      </div>
+    <div class="gold-line"></div>
 
-      <div class="photo-item">
-        <img src="images/photo2.jpg" alt="Our memory 2" loading="lazy">
-        <p class="photo-caption">তোমার সঙ্গে 💛</p>
-      </div>
-
-      <div class="photo-item">
-        <img src="images/photo3.jpg" alt="Our memory 3" loading="lazy">
-        <p class="photo-caption">ভালোবাসার স্মৃতি ✨</p>
-      </div>
-
-      <div class="photo-item">
-        <img src="images/photo4.jpg" alt="Our memory 4" loading="lazy">
-        <p class="photo-caption">তুমি আর আমি 🥰</p>
-      </div>
-
-      <div class="photo-item">
-        <img src="images/photo5.jpg" alt="Our memory 5" loading="lazy">
-        <p class="photo-caption">একসঙ্গে পথচলা 💕</p>
-      </div>
-
-      <div class="photo-item">
-        <img src="images/photo6.jpg" alt="Our memory 6" loading="lazy">
-        <p class="photo-caption">মনের মতো মানুষ ❤️</p>
-      </div>
-
-      <div class="photo-item">
-        <img src="images/photo7.jpg" alt="Our memory 7" loading="lazy">
-        <p class="photo-caption">আরও অনেক স্মৃতি 💫</p>
-      </div>
-
-      <div class="photo-item">
-        <img src="images/photo8.jpg" alt="Our memory 8" loading="lazy">
-        <p class="photo-caption">আমাদের ছোট্ট পৃথিবী 💛</p>
-      </div>
-
-      <div class="photo-item">
-        <img src="images/photo9.jpg" alt="Our memory 9" loading="lazy">
-        <p class="photo-caption">চিরদিনের ভালোবাসা ♾️</p>
-      </div>
-    </div>
-
-    <p class="note">
-      ছবিগুলো images ফোল্ডারে photo1.jpg থেকে photo9.jpg নামে রাখবে।
+    <p style="font-size:24px;color:var(--light-gold);">
+      তুমি আমার আজ, তুমি আমার আগামী। ❤️
     </p>
-  </section>
 
-  <!-- FINAL WISH -->
-  <section>
-    <div class="panel">
-      <h2>Forever & Always ❤️</h2>
+    <p class="note">With all my love, forever yours — এশা 💌</p>
 
-      <p class="subtitle">
-        Happy Birthday, My Dear Husband! 💛<br>
-        তোমার জীবনের প্রতিটি দিন আনন্দে ভরে উঠুক।
-        আমাদের ভালোবাসা আরও গভীর হোক, আর একসঙ্গে কাটানো
-        প্রতিটি মুহূর্ত হয়ে উঠুক নতুন একটি সুন্দর স্মৃতি।
-      </p>
+    <button class="btn" onclick="launchFireworks()">✨ Make a Birthday Wish</button>
+  </div>
+</section>
 
-      <div class="gold-line"></div>
-      <p style="font-size:24px;color:var(--light-gold);">
-        তুমি আমার আজ, তুমি আমার আগামী। ❤️
-      </p>
-
-      <p class="note">With all my love, forever yours — এশা 💌</p>
-
-      <button class="btn" onclick="launchFireworks()">
-        ✨ Make a Birthday Wish
-      </button>
-    </div>
-  </section>
 </main>
 
 <footer>
@@ -626,7 +583,7 @@ footer {
 </footer>
 
 <script>
-/* COUNTDOWN: JANUARY 3 */
+/* COUNTDOWN TO NEXT JANUARY 3 */
 function getNextBirthday() {
   const now = new Date();
   let year = now.getFullYear();
@@ -639,7 +596,7 @@ function getNextBirthday() {
   return birthday;
 }
 
-let targetBirthday = getNextBirthday();
+const targetBirthday = getNextBirthday();
 
 function updateCountdown() {
   const now = new Date();
@@ -647,119 +604,68 @@ function updateCountdown() {
   if (now >= targetBirthday) {
     document.getElementById("countdownMessage").textContent =
       "শুভ জন্মদিন, আমার প্রিয় মানুষ! আজ তোমার দিন। ❤️";
-
-    document.getElementById("days").textContent = "00";
-    document.getElementById("hours").textContent = "00";
-    document.getElementById("minutes").textContent = "00";
-    document.getElementById("seconds").textContent = "00";
-
+    ["days", "hours", "minutes", "seconds"].forEach(id => {
+      document.getElementById(id).textContent = "00";
+    });
     return;
   }
 
-  const difference = targetBirthday.getTime() - now.getTime();
+  const diff = targetBirthday - now;
 
-  const days = Math.floor(difference / (1000 * 60 * 60 * 24));
-  const hours = Math.floor((difference / (1000 * 60 * 60)) % 24);
-  const minutes = Math.floor((difference / (1000 * 60)) % 60);
-  const seconds = Math.floor((difference / 1000) % 60);
+  document.getElementById("days").textContent =
+    String(Math.floor(diff / 86400000)).padStart(2, "0");
 
-  document.getElementById("days").textContent = String(days).padStart(2, "0");
-  document.getElementById("hours").textContent = String(hours).padStart(2, "0");
-  document.getElementById("minutes").textContent = String(minutes).padStart(2, "0");
-  document.getElementById("seconds").textContent = String(seconds).padStart(2, "0");
+  document.getElementById("hours").textContent =
+    String(Math.floor(diff / 3600000) % 24).padStart(2, "0");
+
+  document.getElementById("minutes").textContent =
+    String(Math.floor(diff / 60000) % 60).padStart(2, "0");
+
+  document.getElementById("seconds").textContent =
+    String(Math.floor(diff / 1000) % 60).padStart(2, "0");
 }
 
 updateCountdown();
 setInterval(updateCountdown, 1000);
 
-/* CANDLE EFFECTS */
+/* CANDLES */
 function blowCandles() {
-  document.querySelectorAll(".flame").forEach(flame => {
-    flame.style.display = "none";
+  document.querySelectorAll(".flame").forEach(el => {
+    el.style.display = "none";
   });
 
   document.getElementById("candleMessage").textContent =
-    "ইয়েই! তোমার সব মোমবাতি নিভে গেছে! ❤️ তোমার সব সুন্দর ইচ্ছা পূরণ হোক।";
+    "ইয়েই! মোমবাতি নিভে গেছে! ❤️ তোমার সব সুন্দর ইচ্ছা পূরণ হোক।";
 
   launchFireworks();
 }
 
 function relightCandles() {
-  document.querySelectorAll(".flame").forEach(flame => {
-    flame.style.display = "block";
+  document.querySelectorAll(".flame").forEach(el => {
+    el.style.display = "block";
   });
 
   document.getElementById("candleMessage").textContent =
-    "মোমবাতিগুলো আবার জ্বলে উঠেছে! এবার আরেকটা ইচ্ছা করো। 🥰";
+    "মোমবাতিগুলো আবার জ্বলে উঠেছে! 🥰";
 }
 
 /* SECRET MESSAGE */
 function revealSecret() {
-  const secret = document.getElementById("secretMessage");
-  const button = document.getElementById("secretButton");
+  const box = document.getElementById("secretMessage");
+  box.classList.toggle("show");
 
-  secret.classList.toggle("show");
-
-  button.textContent = secret.classList.contains("show")
-    ? "Close My Secret 💌"
-    : "Open My Secret ❤️";
+  document.getElementById("secretButton").textContent =
+    box.classList.contains("show")
+      ? "Close My Secret 💌"
+      : "Open My Secret ❤️";
 }
 
-/* BIRTHDAY MELODY - GENERATED WITH WEB AUDIO */
+/* BIRTHDAY MELODY */
 let audioContext = null;
 let melodyTimers = [];
 
-function playBirthdayMelody() {
-  stopBirthdayMelody();
-
-  try {
-    audioContext = new (window.AudioContext || window.webkitAudioContext)();
-
-    const melody = [
-      [392, 0.00], [392, 0.22], [440, 0.45], [392, 0.70],
-      [523, 0.95], [494, 1.30],
-      [392, 1.75], [392, 1.97], [440, 2.20], [392, 2.45],
-      [587, 2.70], [523, 3.05],
-      [392, 3.50], [392, 3.72], [784, 3.95], [659, 4.20],
-      [523, 4.45], [494, 4.70], [440, 4.95],
-      [698, 5.45], [698, 5.67], [659, 5.90], [523, 6.15],
-      [587, 6.40], [523, 6.75]
-    ];
-
-    melody.forEach(([frequency, time]) => {
-      const timer = setTimeout(() => {
-        if (!audioContext || audioContext.state === "closed") return;
-
-        const oscillator = audioContext.createOscillator();
-        const gain = audioContext.createGain();
-
-        oscillator.type = "sine";
-        oscillator.frequency.value = frequency;
-
-        gain.gain.setValueAtTime(0.0001, audioContext.currentTime);
-        gain.gain.exponentialRampToValueAtTime(
-          0.18, audioContext.currentTime + 0.025
-        );
-        gain.gain.exponentialRampToValueAtTime(
-          0.0001, audioContext.currentTime + 0.32
-        );
-
-        oscillator.connect(gain);
-        gain.connect(audioContext.destination);
-
-        oscillator.start();
-        oscillator.stop(audioContext.currentTime + 0.34);
-      }, time * 1000);
-
-      melodyTimers.push(timer);
-    });
-  } catch (error) {
-    alert("তোমার ব্রাউজারে অডিও চালানো যাচ্ছে না। আবার চেষ্টা করো।");
-  }
-}
-
 function stopBirthdayMelody() {
-  melodyTimers.forEach(timer => clearTimeout(timer));
+  melodyTimers.forEach(clearTimeout);
   melodyTimers = [];
 
   if (audioContext && audioContext.state !== "closed") {
@@ -769,10 +675,51 @@ function stopBirthdayMelody() {
   audioContext = null;
 }
 
+function playBirthdayMelody() {
+  stopBirthdayMelody();
+
+  try {
+    audioContext = new (window.AudioContext || window.webkitAudioContext)();
+
+    const notes = [
+      [392,0],[392,.22],[440,.45],[392,.70],[523,.95],[494,1.3],
+      [392,1.75],[392,1.97],[440,2.2],[392,2.45],[587,2.7],[523,3.05],
+      [392,3.5],[392,3.72],[784,3.95],[659,4.2],[523,4.45],
+      [494,4.7],[440,4.95],[698,5.45],[698,5.67],[659,5.9],
+      [523,6.15],[587,6.4],[523,6.75]
+    ];
+
+    notes.forEach(([frequency, time]) => {
+      const timer = setTimeout(() => {
+        if (!audioContext || audioContext.state === "closed") return;
+
+        const osc = audioContext.createOscillator();
+        const gain = audioContext.createGain();
+
+        osc.type = "sine";
+        osc.frequency.value = frequency;
+
+        gain.gain.setValueAtTime(.0001, audioContext.currentTime);
+        gain.gain.exponentialRampToValueAtTime(.16, audioContext.currentTime + .025);
+        gain.gain.exponentialRampToValueAtTime(.0001, audioContext.currentTime + .32);
+
+        osc.connect(gain);
+        gain.connect(audioContext.destination);
+
+        osc.start();
+        osc.stop(audioContext.currentTime + .34);
+      }, time * 1000);
+
+      melodyTimers.push(timer);
+    });
+  } catch (error) {
+    alert("অডিও চালানো যাচ্ছে না। আবার চেষ্টা করো।");
+  }
+}
+
 /* GOLDEN FIREWORKS */
 const canvas = document.getElementById("fireworks");
 const ctx = canvas.getContext("2d");
-
 let particles = [];
 let animationRunning = false;
 
@@ -781,7 +728,6 @@ function resizeCanvas() {
 
   canvas.width = window.innerWidth * dpr;
   canvas.height = window.innerHeight * dpr;
-
   canvas.style.width = window.innerWidth + "px";
   canvas.style.height = window.innerHeight + "px";
 
@@ -792,18 +738,15 @@ window.addEventListener("resize", resizeCanvas);
 resizeCanvas();
 
 function createBurst(x, y) {
-  const count = 55;
-
-  for (let i = 0; i < count; i++) {
-    const angle = (Math.PI * 2 * i) / count;
+  for (let i = 0; i < 55; i++) {
+    const angle = Math.PI * 2 * i / 55;
     const speed = 1 + Math.random() * 4;
 
     particles.push({
-      x: x,
-      y: y,
+      x, y,
       vx: Math.cos(angle) * speed,
       vy: Math.sin(angle) * speed,
-      life: 60 + Math.random() * 35,
+      life: 70 + Math.random() * 25,
       maxLife: 95,
       size: 1.5 + Math.random() * 2.5,
       color: ["#ffe9a8", "#e8c56b", "#fff4d6", "#c9942e"][
@@ -815,8 +758,8 @@ function createBurst(x, y) {
 
 function launchFireworks() {
   createBurst(
-    window.innerWidth * (0.2 + Math.random() * 0.6),
-    window.innerHeight * (0.15 + Math.random() * 0.45)
+    window.innerWidth * (.2 + Math.random() * .6),
+    window.innerHeight * (.15 + Math.random() * .45)
   );
 
   if (!animationRunning) {
@@ -833,9 +776,9 @@ function animateFireworks() {
   particles.forEach(p => {
     p.x += p.vx;
     p.y += p.vy;
-    p.vy += 0.025;
-    p.vx *= 0.99;
-    p.vy *= 0.99;
+    p.vy += .025;
+    p.vx *= .99;
+    p.vy *= .99;
     p.life--;
 
     ctx.globalAlpha = Math.max(0, p.life / p.maxLife);
@@ -862,26 +805,20 @@ function animateFireworks() {
 /* FLOATING GOLDEN HEARTS */
 function createFloatingHeart() {
   const heart = document.createElement("div");
-
   heart.className = "heart";
-  heart.textContent = Math.random() > 0.5 ? "♥" : "♡";
+  heart.textContent = Math.random() > .5 ? "♥" : "♡";
   heart.style.left = Math.random() * 100 + "vw";
-  heart.style.fontSize = (12 + Math.random() * 22) + "px";
 
   const duration = 7 + Math.random() * 8;
+  heart.style.fontSize = (12 + Math.random() * 22) + "px";
   heart.style.animationDuration = duration + "s";
 
   document.body.appendChild(heart);
-
   setTimeout(() => heart.remove(), duration * 1000);
 }
 
 setInterval(createFloatingHeart, 900);
-
-/* LITTLE CELEBRATION WHEN PAGE OPENS */
-setTimeout(() => {
-  launchFireworks();
-}, 900);
+setTimeout(launchFireworks, 900);
 </script>
 
 </body>
