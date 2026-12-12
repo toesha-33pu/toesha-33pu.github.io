@@ -4,405 +4,409 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title> Happy burthday My dear Husband ✨</title>
+<title>Happy Birthday, My Dear Husband ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Dancing+Script:wght@500;600;700&display=swap" rel="stylesheet">
 
 <style>
-@import url('https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Dancing+Script:wght@500;600;700&display=swap');
-
 :root {
-  --gold: #d4af37;
-  --light-gold: #fff0b0;
-  --cream: #fff3d6;
-  --black: #100d09;
-  --panel: #21190e;
+  --gold: #e8c56b;
+  --light-gold: #ffe9a8;
+  --cream: #fff4d6;
+  --dark: #090806;
+  --card: #17130d;
 }
 
 * {
+  box-sizing: border-box;
   margin: 0;
   padding: 0;
-  box-sizing: border-box;
 }
 
-html { scroll-behavior: smooth; }
+html {
+  scroll-behavior: smooth;
+}
 
 body {
-  font-family: 'Hind Siliguri', sans-serif;
-  background: var(--black);
+  background: radial-gradient(ellipse at top, #30220d 0%, #100d08 45%, #050505 100%);
   color: var(--cream);
-  text-align: center;
+  font-family: 'Hind Siliguri', sans-serif;
   overflow-x: hidden;
-}
-
-section { padding: 65px 16px; }
-
-h1, h2, h3 { color: var(--light-gold); }
-
-h2 {
-  font-size: clamp(24px, 5vw, 34px);
-  margin-bottom: 20px;
-}
-
-p { line-height: 1.9; }
-
-.script { font-family: 'Dancing Script', cursive; }
-
-.gold-text {
-  background: linear-gradient(
-    110deg, #a77b24, #fff0a6, #d4af37, #fff8d5, #b58b30
-  );
-  background-size: 200% auto;
-  color: transparent;
-  -webkit-background-clip: text;
-  background-clip: text;
-  animation: shine 5s linear infinite;
-}
-
-@keyframes shine {
-  to { background-position: 200% center; }
+  min-height: 100vh;
 }
 
 button {
-  padding: 12px 22px;
-  margin: 8px 4px;
-  border: 1px solid #f6dc8a;
-  border-radius: 30px;
-  background: linear-gradient(135deg, #fff0b0, #c49a32, #f8e6a0);
-  color: #261b08;
   font-family: inherit;
-  font-weight: 700;
-  font-size: 15px;
-  cursor: pointer;
-  transition: .3s;
 }
-
-button:hover {
-  transform: translateY(-3px);
-  box-shadow: 0 0 22px #d4af3755;
-}
-
-.hero {
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-  padding: 35px 18px;
-  position: relative;
-  overflow: hidden;
-  background:
-    radial-gradient(ellipse at center, #62491d55, transparent 65%),
-    linear-gradient(135deg, #100d09, #241a0b, #100d09);
-  border-bottom: 1px solid #d4af3744;
-}
-
-.hero::before, .hero::after {
-  content: "✦";
-  position: absolute;
-  font-size: 28px;
-  color: var(--gold);
-  animation: twinkle 2s infinite alternate;
-}
-
-.hero::before { top: 16%; left: 12%; }
-.hero::after { bottom: 15%; right: 12%; animation-delay: 1s; }
-
-@keyframes twinkle {
-  from { opacity: .25; transform: scale(.8); }
-  to { opacity: 1; transform: scale(1.35); }
-}
-
-.eyebrow {
-  font-size: 12px;
-  letter-spacing: 3px;
-  color: #d9bd71;
-}
-
-.hero h1 {
-  font-size: clamp(38px, 8vw, 70px);
-  line-height: 1.5;
-  margin: 18px 0;
-}
-
-.subtitle {
-  max-width: 570px;
-  margin: 12px auto 22px;
-  color: #ead9b5;
-  font-size: 17px;
-}
-
-.heart {
-  display: inline-block;
-  color: var(--gold);
-  animation: heartbeat 1.2s infinite;
-}
-
-@keyframes heartbeat {
-  0%, 100% { transform: scale(1); }
-  50% { transform: scale(1.18); }
-}
-
-.card {
-  max-width: 760px;
-  width: 100%;
-  margin: auto;
-  padding: 28px 22px;
-  background: linear-gradient(145deg, #261e12, #15110b);
-  border: 1px solid #c6a24c77;
-  border-radius: 20px;
-  box-shadow: 0 12px 35px #0005;
-}
-
-.gold-divider {
-  width: 90px;
-  height: 2px;
-  margin: 14px auto 25px;
-  background: linear-gradient(90deg, transparent, var(--gold), transparent);
-}
-
-.countdown {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 12px;
-  margin: 25px 0;
-}
-
-.time-box {
-  min-width: 75px;
-  padding: 14px 12px;
-  border: 1px solid #d4af3777;
-  border-radius: 13px;
-  background: linear-gradient(145deg, #382a16, #19140d);
-}
-
-.time-box strong {
-  display: block;
-  font-size: 29px;
-  color: var(--light-gold);
-}
-
-.time-box span { font-size: 13px; color: #d3c094; }
-
-.cake-area {
-  max-width: 450px;
-  margin: 25px auto 0;
-  padding: 28px 10px;
-  background: radial-gradient(ellipse, #4b371c, #19130b);
-  border: 1px solid #d4af3755;
-  border-radius: 20px;
-}
-
-.cake {
-  position: relative;
-  width: 230px;
-  height: 170px;
-  margin: 70px auto 15px;
-}
-
-.cake-body {
-  position: absolute;
-  top: 30px;
-  left: 8px;
-  width: 214px;
-  height: 115px;
-  background: linear-gradient(90deg, #98702a, #fff0b0, #b58a31);
-  border-radius: 0 0 16px 16px;
-  box-shadow: inset 0 -15px #b68b32, 0 8px 20px #0005;
-}
-
-.cake-top {
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 230px;
-  height: 62px;
-  border-radius: 50%;
-  border: 3px solid #fff0b0;
-  background: radial-gradient(ellipse, #fff4ce, #d4af37);
-  z-index: 2;
-}
-
-.cake-top::after {
-  content: "Happy Birthday My Hubby ❤️";
-  position: absolute;
-  top: 15px;
-  left: 0;
-  right: 0;
-  font-size: 12px;
-  font-weight: bold;
-  color: #39250a;
-}
-
-.cake-name {
-  position: absolute;
-  top: 76px;
-  left: 0;
-  right: 0;
-  z-index: 3;
-  color: #39250a;
-  font-size: 25px;
-  font-weight: 700;
-}
-
-.candle {
-  position: absolute;
-  bottom: 138px;
-  left: 107px;
-  width: 16px;
-  height: 43px;
-  border-radius: 3px;
-  background: repeating-linear-gradient(45deg, #fff0bb 0 5px, #b18a32 5px 10px);
-  z-index: 5;
-}
-
-.flame {
-  position: absolute;
-  width: 20px;
-  height: 29px;
-  top: -28px;
-  left: -2px;
-  border-radius: 50% 50% 40% 40%;
-  background: radial-gradient(circle at 50% 65%, #fff9d0 0 20%, #ffcf52 45%, #ff7a21 75%);
-  filter: drop-shadow(0 0 9px #ffcb51);
-  animation: flicker .45s infinite alternate;
-}
-
-@keyframes flicker {
-  from { transform: rotate(-6deg) scale(.95); }
-  to { transform: rotate(6deg) scale(1.08); }
-}
-
-.letter {
-  text-align: left;
-  white-space: pre-line;
-  font-size: 16px;
-  line-height: 2;
-  color: #f1e3c5;
-}
-
-.signature {
-  text-align: right;
-  margin-top: 20px;
-  color: var(--light-gold);
-  font-weight: 700;
-}
-
-.secret {
-  display: none;
-  margin-top: 20px;
-  padding: 22px;
-  border-radius: 16px;
-  background: linear-gradient(135deg, #342719, #1c150d);
-  border: 1px solid #d4af3777;
-  line-height: 2;
-}
-
-.gallery {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 12px;
-  max-width: 850px;
-  margin: 28px auto;
-}
-
-.gallery img {
-  width: 100%;
-  height: 220px;
-  object-fit: cover;
-  border-radius: 13px;
-  border: 2px solid var(--gold);
-  box-shadow: 0 5px 20px #0006;
-  transition: .3s;
-}
-
-.gallery img:hover { transform: scale(1.035); }
-
-.music-note {
-  font-size: 42px;
-  margin: 10px;
-  animation: heartbeat 1.2s infinite;
-}
-
-.small-note {
-  font-size: 13px;
-  color: #bda77b;
-  margin-top: 12px;
-}
-
-footer {
-  padding: 38px 16px;
-  background: linear-gradient(135deg, #241a0c, #100d09);
-  border-top: 1px solid #d4af3766;
-  color: #e9d39c;
-}
-
-footer p { margin: 8px; }
 
 #fireworks {
   position: fixed;
   inset: 0;
   width: 100%;
   height: 100%;
+  z-index: 0;
   pointer-events: none;
-  z-index: 50;
+}
+
+main {
+  position: relative;
+  z-index: 1;
+}
+
+section {
+  width: min(900px, 92%);
+  margin: auto;
+  padding: 65px 0;
+  text-align: center;
+}
+
+.hero {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding-top: 65px;
+}
+
+.eyebrow {
+  color: var(--gold);
+  letter-spacing: 4px;
+  font-size: 12px;
+  text-transform: uppercase;
+  margin-bottom: 18px;
+}
+
+h1 {
+  font-family: 'Dancing Script', cursive;
+  color: var(--light-gold);
+  font-size: clamp(43px, 9vw, 78px);
+  line-height: 1.15;
+  text-shadow: 0 0 25px #dca93b55;
+  margin-bottom: 20px;
+}
+
+.subtitle {
+  color: #f5e4bc;
+  font-size: 17px;
+  line-height: 1.9;
+  max-width: 650px;
+  margin: 0 auto 25px;
+}
+
+.gold {
+  color: var(--gold);
+}
+
+.gold-line {
+  width: 120px;
+  height: 2px;
+  margin: 25px auto;
+  background: linear-gradient(90deg, transparent, var(--gold), transparent);
+}
+
+h2 {
+  font-family: 'Dancing Script', cursive;
+  color: var(--light-gold);
+  font-size: clamp(34px, 6vw, 52px);
+  margin-bottom: 18px;
+}
+
+h3 {
+  color: var(--gold);
+  margin-bottom: 12px;
+}
+
+.panel {
+  background: linear-gradient(145deg, #21190eeb, #0e0c09f5);
+  border: 1px solid #c9a64c66;
+  border-radius: 22px;
+  padding: 28px 22px;
+  margin: 25px auto;
+  box-shadow: 0 15px 45px #0005, inset 0 0 25px #d8ac3210;
+}
+
+.btn {
+  display: inline-block;
+  border: 1px solid var(--gold);
+  border-radius: 30px;
+  padding: 12px 23px;
+  margin: 7px;
+  color: #171006;
+  background: linear-gradient(135deg, #fff0b8, #d7a83e);
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: .25s;
+  box-shadow: 0 5px 20px #d5a12a22;
+}
+
+.btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 25px #e6bd5944;
+}
+
+.btn-outline {
+  color: var(--light-gold);
+  background: #17120b;
+}
+
+.countdown {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 25px 0;
+}
+
+.time-box {
+  width: 100px;
+  padding: 18px 8px;
+  border: 1px solid #c8a34b88;
+  border-radius: 15px;
+  background: #1a140b;
+}
+
+.time-box strong {
+  display: block;
+  font-size: 32px;
+  color: var(--light-gold);
+}
+
+.time-box span {
+  color: #d9c69a;
+  font-size: 13px;
+}
+
+.cake-area {
+  margin: 30px auto 15px;
+  position: relative;
+  width: min(330px, 90%);
+  padding-top: 55px;
+}
+
+.candle-row {
+  display: flex;
+  justify-content: center;
+  gap: 18px;
+  position: relative;
+  z-index: 3;
+  height: 64px;
+  align-items: flex-end;
+}
+
+.candle {
+  width: 12px;
+  height: 52px;
+  border-radius: 5px 5px 2px 2px;
+  background: repeating-linear-gradient(
+    45deg, #f8e9bc 0 7px, #c49b43 7px 12px
+  );
+  position: relative;
+}
+
+.flame {
+  position: absolute;
+  width: 17px;
+  height: 25px;
+  background: radial-gradient(ellipse at 50% 70%, #fff9b6 0%, #ffc02f 42%, #ff6726 75%, transparent 78%);
+  border-radius: 50% 50% 40% 40%;
+  top: -27px;
+  left: -2px;
+  transform-origin: center bottom;
+  animation: flicker .45s infinite alternate;
+  filter: drop-shadow(0 0 8px #ffb72f);
+}
+
+@keyframes flicker {
+  from { transform: rotate(-7deg) scale(.95); }
+  to { transform: rotate(7deg) scale(1.08); }
+}
+
+.cake-top {
+  position: relative;
+  z-index: 2;
+  background: linear-gradient(135deg, #ffe7a1, #bd8a2f);
+  color: #2a1907;
+  padding: 19px 8px;
+  border-radius: 50% 50% 12px 12px / 28% 28% 12px 12px;
+  border-bottom: 8px solid #9d6b20;
+  box-shadow: inset 0 5px 12px #fff5c7;
+}
+
+.cake-top .cake-title {
+  font-family: 'Dancing Script', cursive;
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.cake-top .cake-name {
+  font-family: 'Hind Siliguri', sans-serif;
+  font-size: 28px;
+  font-weight: 700;
+  margin-top: 4px;
+}
+
+.cake-base {
+  height: 65px;
+  background: linear-gradient(90deg, #86531c, #f4d17c, #a96e22);
+  border-radius: 10px 10px 20px 20px;
+  border-bottom: 7px solid #704419;
+  position: relative;
+  margin-top: -1px;
+}
+
+.cake-base::before {
+  content: "✦  ✧  ✦  ✧  ✦";
+  display: block;
+  padding-top: 18px;
+  color: #fff1bc;
+  font-size: 18px;
+}
+
+.cake-plate {
+  width: 110%;
+  height: 15px;
+  margin-left: -5%;
+  background: linear-gradient(#f9e7b2, #b78c3b);
+  border-radius: 50%;
+  box-shadow: 0 8px 20px #0008;
+}
+
+.note {
+  color: #e5d4ad;
+  font-size: 15px;
+  line-height: 1.9;
+  margin-top: 16px;
+}
+
+.letter {
+  text-align: left;
+  color: #f4e5c2;
+  font-size: 17px;
+  line-height: 2;
+  white-space: pre-line;
+}
+
+.signature {
+  font-family: 'Dancing Script', cursive;
+  font-size: 31px;
+  text-align: right;
+  color: var(--light-gold);
+  margin-top: 20px;
+}
+
+.secret-box {
+  display: none;
+  margin-top: 20px;
+  padding: 22px;
+  border: 1px dashed var(--gold);
+  border-radius: 15px;
+  color: var(--light-gold);
+  font-size: 18px;
+  line-height: 1.9;
+  animation: appear .6s ease;
+}
+
+.secret-box.show {
+  display: block;
+}
+
+@keyframes appear {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 13px;
+  margin-top: 25px;
+}
+
+.gallery img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  border-radius: 14px;
+  border: 1px solid #d7b65d88;
+  background: #21190e;
+  transition: .3s;
+}
+
+.gallery img:hover {
+  transform: scale(1.035);
+  box-shadow: 0 0 20px #e8c56b44;
+}
+
+.photo-caption {
+  font-size: 12px;
+  color: #d9c69a;
+  margin-top: 7px;
+}
+
+.photo-item {
+  min-width: 0;
+}
+
+footer {
+  text-align: center;
+  padding: 35px 15px 45px;
+  color: #c9b58b;
+  line-height: 2;
+  position: relative;
+  z-index: 1;
+}
+
+.heart {
+  position: fixed;
+  bottom: -30px;
+  z-index: 0;
+  pointer-events: none;
+  animation: floatUp linear forwards;
+  color: var(--gold);
+  opacity: .65;
 }
 
 @keyframes floatUp {
-  to {
-    transform: translateY(-110vh) rotate(35deg);
-    opacity: 0;
-  }
+  from { transform: translateY(0) rotate(0); opacity: 0; }
+  15% { opacity: .7; }
+  to { transform: translateY(-110vh) rotate(35deg); opacity: 0; }
 }
 
 @media (max-width: 600px) {
-  section { padding: 48px 13px; }
-  .card { padding: 23px 15px; }
-  .gallery { grid-template-columns: repeat(2, 1fr); gap: 9px; }
-  .gallery img { height: 170px; }
-  .letter { font-size: 15px; }
+  section { padding: 48px 0; }
+  .panel { padding: 23px 15px; }
+  .gallery { grid-template-columns: repeat(2, 1fr); gap: 10px; }
+  .time-box { width: 72px; padding: 13px 5px; }
+  .time-box strong { font-size: 26px; }
+  .subtitle { font-size: 15px; }
 }
 </style>
 </head>
 
 <body>
-
 <canvas id="fireworks"></canvas>
 
-<!-- HERO -->
-<section class="hero">
-  <div class="eyebrow">MADE WITH LOVE, JUST FOR YOU</div>
+<main>
+  <!-- FIRST BIRTHDAY WISH -->
+  <section class="hero">
+    <div class="eyebrow">A Special Day • Just For You</div>
 
-  <h1>
-    Happy Birthday<br>
-    <span class="script gold-text">My dear husband </span>
-    <span class="heart">♡</span>
-  </h1>
+    <h1>Happy Birthday,<br>My Dear Husband ❤️</h1>
 
-  <p class="subtitle">
-    আমার পৃথিবীর সবচেয়ে প্রিয় মানুষটার জন্য<br>
-    একটুখানি ভালোবাসা, অনেকখানি অনুভূতি। ❤️
-  </p>
+    <div class="gold-line"></div>
 
-  <div class="script gold-text" style="font-size:38px">
-    You are my forever.
-  </div>
+    <p class="subtitle">
+      আমার জীবনের সবচেয়ে প্রিয় মানুষটির জন্য
+      আজকের এই ছোট্ট আয়োজন। 💛<br>
+      তুমি আমার সুখের ঠিকানা, আমার ভালোবাসা,
+      আর আমার প্রতিদিনের সবচেয়ে সুন্দর অনুভূতি।
+    </p>
 
-  <p style="margin:20px 0">
-    তুমি আছো বলেই আমার পৃথিবীটা এত সুন্দর। ✨
-  </p>
-
-  <button onclick="goTo('countdownSection')">
-    তোমার সারপ্রাইজ দেখো ♡
-  </button>
-</section>
-
-<!-- COUNTDOWN -->
-<section id="countdownSection">
-  <h2>আমার মনের মানুষের বিশেষ দিন ✨</h2>
-  <div class="gold-divider"></div>
-
-  <div class="card">
-    <p id="countdownMessage">তোমার বিশেষ দিনের অপেক্ষায় আছি...</p>
+    <p class="gold">৩ জানুয়ারি — তোমার বিশেষ দিন 🎂</p>
 
     <div class="countdown" id="countdown">
       <div class="time-box"><strong id="days">00</strong><span>দিন</span></div>
@@ -411,208 +415,218 @@ footer p { margin: 8px; }
       <div class="time-box"><strong id="seconds">00</strong><span>সেকেন্ড</span></div>
     </div>
 
-    <p>
-      তোমার হাসিটা আমার সবচেয়ে প্রিয় দৃশ্য।<br>
-      তুমি আমার সুখের ঠিকানা। 💛
+    <p id="countdownMessage" class="note">
+      তোমার বিশেষ দিনটির অপেক্ষায় আছি... ❤️
     </p>
-  </div>
-</section>
 
-<!-- CAKE -->
-<section>
-  <h2>এবার জন্মদিনের কেক কাটার পালা 🎂</h2>
-  <div class="gold-divider"></div>
+    <button class="btn" onclick="document.getElementById('birthdayCake').scrollIntoView({behavior:'smooth'})">
+      তোমার সারপ্রাইজ দেখো ✨
+    </button>
+  </section>
 
-  <div class="card">
-    <p>আমার প্রিয় মানুষটার জন্য ছোট্ট একটা মিষ্টি আয়োজন। ✨</p>
+  <!-- BIRTHDAY CAKE -->
+  <section id="birthdayCake">
+    <h2>A Cake Full of Love 🎂</h2>
+    <p class="subtitle">তোমার জন্য ভালোবাসায় সাজানো ছোট্ট একটি কেক।</p>
 
-    <div class="cake-area">
-      <div class="cake">
-        <div class="candle">
-          <div class="flame" id="flame"></div>
+    <div class="panel">
+      <div class="cake-area">
+        <div class="candle-row" id="candleRow">
+          <div class="candle"><div class="flame"></div></div>
+          <div class="candle"><div class="flame"></div></div>
+          <div class="candle"><div class="flame"></div></div>
+          <div class="candle"><div class="flame"></div></div>
+          <div class="candle"><div class="flame"></div></div>
         </div>
-        <div class="cake-body"></div>
-        <div class="cake-top"></div>
-        <div class="cake-name">তপু ❤️</div>
+
+        <div class="cake-top">
+          <div class="cake-title">Happy Birthday<br>My Hubby ❤️</div>
+          <div class="cake-name">তপু</div>
+        </div>
+        <div class="cake-base"></div>
+        <div class="cake-plate"></div>
       </div>
 
-      <p id="candleHint">
-        একটা সুন্দর ইচ্ছা করো, তারপর মোমবাতি নেভাও! 🕯️
+      <p class="note" id="candleMessage">
+        চোখ বন্ধ করে একটা ইচ্ছা করো, তারপর মোমবাতি নেভাও! 🥰
       </p>
 
-      <button onclick="blowCandles()">মোমবাতি নেভাও 🌬️</button>
-      <button onclick="relightCandles()">আবার জ্বালাও 🕯️</button>
+      <button class="btn" onclick="blowCandles()">💨 মোমবাতি নেভাও</button>
+      <button class="btn btn-outline" onclick="relightCandles()">🕯️ আবার জ্বালাও</button>
+      <br>
+      <button class="btn" onclick="playBirthdayMelody()">🎵 Birthday Melody</button>
     </div>
-  </div>
-</section>
+  </section>
 
-<!-- MUSIC -->
-<section>
-  <h2>শুধু তোমার জন্য একটা সুর 🎶</h2>
-  <div class="gold-divider"></div>
-
-  <div class="card">
-    <div class="music-note">♫ ✨ ♫</div>
-
-    <p>
-      আমার জীবনসঙ্গী, এই সুরের প্রতিটি মুহূর্তে<br>
-      মিশে থাকুক তোমার জন্য আমার ভালোবাসা।
-    </p>
-
-    <button onclick="playBirthdaySong()">জন্মদিনের সুর চালাও 🎹</button>
-    <button onclick="stopBirthdaySong()">সুর থামাও</button>
-
-    <p id="musicStatus" class="small-note">
-      তোমার জন্য একটি মিষ্টি জন্মদিনের সুর। ❤️
-    </p>
-
-    <div class="gold-divider"></div>
-
-    <p style="margin-bottom:12px">আরও একটি রোমান্টিক গান 🎧</p>
-
-    <audio id="romanticSong" controls loop style="width:100%">
-      <source src="romantic-song.mp3" type="audio/mpeg">
-      তোমার ব্রাউজার অডিও চালাতে পারছে না।
-    </audio>
-
-    <p class="small-note">
-      romantic-song.mp3 ফাইলটি index.html-এর একই ফোল্ডারে রাখবে।
-    </p>
-  </div>
-</section>
-
-<!-- LOVE LETTER -->
-<section>
-  <h2>আমার মনের মানুষের জন্য ভালোবাসার চিঠি 💌</h2>
-  <div class="gold-divider"></div>
-
-  <div class="card letter">প্রিয়তম,
-
-শুভ জন্মদিন, আমার ভালোবাসা! ❤️
-
-তোমাকে জীবনে পাওয়া আমার কাছে আল্লাহর দেওয়া অনেক সুন্দর একটা উপহার। তোমার সঙ্গে কাটানো ছোট ছোট মুহূর্তগুলোও আমার কাছে অমূল্য।
-
-সবসময় হয়তো মুখে বলে বোঝাতে পারি না, কিন্তু তুমি আমার জীবনে কতটা গুরুত্বপূর্ণ, সেটা আমার মন জানে।
-
-তুমি আমার হাসির কারণ, মন খারাপের দিনে আমার শান্তি, আর ভবিষ্যতের সব স্বপ্নের সঙ্গী।
-
-দূরে থাকলেও আমার ভালোবাসা তোমার কাছেই থাকে। তোমার সঙ্গে আরও অনেক জন্মদিন কাটাতে চাই, তোমার হাসিমুখ দেখতে চাই, আর প্রতিদিন নতুন করে তোমাকেই ভালোবাসতে চাই।
-
-আল্লাহ যেন তোমাকে সুস্থ রাখেন, তোমার রিজিকে বরকত দেন, তোমার সব ভালো স্বপ্ন পূরণ করেন। আমাদের সম্পর্ককে ভালোবাসা, বিশ্বাস আর রহমতে ভরিয়ে দেন। আমিন। 🤲
-
-আমার রাজপুত্র, জীবনে যত দিন আসুক, তোমার হাতটা ধরে পাশে থাকতে চাই। সুখে-দুঃখে আমরা যেন একে অপরের আশ্রয় হতে পারি।
-
-তুমি আমার আজ, আমার আগামীকাল, আর আমার চিরদিনের গল্প। 💛
-
-    <div class="signature">
-      ইতি,<br>
-      তোমার এশা ♡
-    </div>
-  </div>
-</section>
-
-<!-- SECRET MESSAGE -->
-<section>
-  <h2>তোমার জন্য একটা গোপন কথা আছে 🤫</h2>
-  <div class="gold-divider"></div>
-
-  <div class="card">
-    <p>এই কথাটা শুধু আমার প্রিয় মানুষটার জন্য। 💛</p>
-
-    <button onclick="revealSecret()">গোপন কথাটা খুলে দেখো 💌</button>
-
-    <div class="secret" id="secretMessage">
-      <h3>একটা কথা বলি? ❤️</h3>
-
-      <p>
-        তুমি শুধু আমার স্বামী নও,<br>
-        তুমি আমার সবচেয়ে আপন মানুষ,<br>
-        আমার সুখের ঠিকানা,<br>
-        আমার মনের শান্তি,<br>
-        আর আমার সব স্বপ্নের সঙ্গী। 💍
+  <!-- ROMANTIC MUSIC -->
+  <section id="music">
+    <h2>A Little Music for You 🎶</h2>
+    <div class="panel">
+      <p class="subtitle">
+        তোমার জন্মদিনে ভালোবাসার সুরে ভরে উঠুক প্রতিটি মুহূর্ত। ❤️
       </p>
 
-      <p>
-        হাজারবার সুযোগ পেলেও<br>
-        আমি তোমাকেই বেছে নেব।<br>
-        আজ, আগামীকাল, আর সারাজীবন। ✨
+      <button class="btn" onclick="playBirthdayMelody()">▶ Play Birthday Tune</button>
+      <button class="btn btn-outline" onclick="stopBirthdayMelody()">⏸ Stop Tune</button>
+
+      <div class="gold-line"></div>
+
+      <h3>Our Romantic Song 💕</h3>
+      <p class="note">
+        নিজের পছন্দের romantic song-টি নিচের ফাইলে রাখলে এখানে চালাতে পারবে।
       </p>
 
-      <p class="script gold-text" style="font-size:36px;margin-top:15px">
-        Forever & Always
-      </p>
+      <audio id="romanticSong" controls preload="metadata" style="width:100%; margin-top:18px;">
+        <source src="romantic-song.mp3" type="audio/mpeg">
+        তোমার ব্রাউজার অডিও চালাতে পারছে না।
+      </audio>
+      <p class="note">ফাইলের নাম ঠিক রাখবে: romantic-song.mp3</p>
     </div>
-  </div>
-</section>
+  </section>
 
-<!-- GALLERY -->
-<section>
-  <h2>আমাদের ভালোবাসার স্মৃতিগুলো 📸</h2>
-  <div class="gold-divider"></div>
+  <!-- LOVE LETTER -->
+  <section id="letter">
+    <h2>A Letter from My Heart 💌</h2>
 
-  <p>কিছু ছবি, অনেক স্মৃতি, আর এক পৃথিবী ভালোবাসা। 💛</p>
+    <div class="panel">
+      <div class="letter">আমার প্রিয় মানুষ,
 
-  <div class="gallery">
-    <img src="photo1.jpg" alt="আমাদের স্মৃতি ১" loading="lazy">
-    <img src="photo2.jpg" alt="আমাদের স্মৃতি ২" loading="lazy">
-    <img src="photo3.jpg" alt="আমাদের স্মৃতি ৩" loading="lazy">
-    <img src="photo4.jpg" alt="আমাদের স্মৃতি ৪" loading="lazy">
-    <img src="photo5.jpg" alt="আমাদের স্মৃতি ৫" loading="lazy">
-    <img src="photo6.jpg" alt="আমাদের স্মৃতি ৬" loading="lazy">
-    <img src="photo7.jpg" alt="আমাদের স্মৃতি ৭" loading="lazy">
-    <img src="photo8.jpg" alt="আমাদের স্মৃতি ৮" loading="lazy">
-    <img src="photo9.jpg" alt="আমাদের স্মৃতি ৯" loading="lazy">
-  </div>
+আজকের দিনটা আমার কাছে অনেক বিশেষ, কারণ এই দিনেই পৃথিবীতে এসেছিলে তুমি। তোমাকে জীবনসঙ্গী হিসেবে পাওয়া আমার জীবনের সবচেয়ে সুন্দর উপহারগুলোর একটি।
 
-  <p class="small-note">
-    ছবিগুলো photo1.jpg থেকে photo9.jpg নামে একই ফোল্ডারে রাখবে।
-  </p>
-</section>
+দূরত্ব আমাদের মাঝে থাকলেও আমার ভালোবাসায় কখনো দূরত্ব নেই। প্রতিদিনের ছোট ছোট মুহূর্তে, প্রতিটি দোয়ায়, প্রতিটি স্বপ্নে তুমি আছো।
 
-<!-- PRAYER -->
-<section>
-  <h2>আমার চিরদিনের সাথীর জন্য দোয়া 🤲</h2>
-  <div class="gold-divider"></div>
+তোমার মুখের হাসি যেন কখনো ম্লান না হয়। আল্লাহ তোমাকে সুস্থ রাখুন, নেক হায়াত দান করুন, তোমার প্রতিটি ভালো ইচ্ছা পূরণ করুন এবং আমাদের একসঙ্গে সুখে থাকার তৌফিক দিন।
 
-  <div class="card">
-    <p>
-      আল্লাহ তোমার জীবনকে সুখ, শান্তি ও বরকতে ভরিয়ে দিন।<br>
-      তোমার সব কষ্ট সহজ করে দিন।<br>
-      তোমার হালাল স্বপ্নগুলো পূরণ করুন।<br>
-      আমাদের ভালোবাসাকে সব বিপদ থেকে হেফাজত করুন।<br>
-      আর আমাদের একসঙ্গে সুন্দর একটা জীবন দান করুন। আমিন। 🤍
+আমি চাই, জীবনের প্রতিটি জন্মদিনে তোমার পাশে থাকতে। আজ, আগামীকাল, আর আমাদের জীবনের প্রতিটি সুন্দর দিনে—তোমার হাতটা এভাবেই ধরে রাখতে চাই।
+
+শুভ জন্মদিন, আমার মনের মানুষ। তুমি আমার জীবনের গল্পের সবচেয়ে প্রিয় অধ্যায়। ❤️</div>
+
+      <div class="signature">ইতি, তোমার এশা ❤️</div>
+    </div>
+  </section>
+
+  <!-- SECRET MESSAGE -->
+  <section id="secret">
+    <h2>A Secret Just for You 🤫</h2>
+
+    <div class="panel">
+      <p class="subtitle">
+        তোমার জন্য এমন একটা কথা আছে, যেটা শুধু তোমাকেই বলতে চাই...
+      </p>
+
+      <button class="btn" id="secretButton" onclick="revealSecret()">
+        Open My Secret ❤️
+      </button>
+
+      <div class="secret-box" id="secretMessage">
+        তুমি শুধু আমার স্বামী নও, তুমি আমার সবচেয়ে আপন মানুষ,
+        আমার শান্তি, আমার ভরসা আর আমার ঘর। 💛
+
+        <br><br>
+
+        পৃথিবী যতই বদলে যাক, আমার দোয়া আর ভালোবাসায়
+        তোমার জন্য জায়গাটা সবসময় একই থাকবে।
+
+        <br><br>
+
+        I would choose you, again and again. ❤️
+      </div>
+    </div>
+  </section>
+
+  <!-- PHOTO GALLERY -->
+  <section id="memories">
+    <h2>Our Beautiful Memories 📸</h2>
+
+    <p class="subtitle">
+      আমাদের একসঙ্গে কাটানো সুন্দর মুহূর্তগুলোই আমার সবচেয়ে প্রিয় স্মৃতি।
     </p>
 
-    <div class="script gold-text" style="font-size:34px;margin-top:24px">
-      You are my favourite person.
+    <div class="gallery">
+      <div class="photo-item">
+        <img src="images/photo1.jpg" alt="Our memory 1" loading="lazy">
+        <p class="photo-caption">আমাদের সুন্দর মুহূর্ত ❤️</p>
+      </div>
+
+      <div class="photo-item">
+        <img src="images/photo2.jpg" alt="Our memory 2" loading="lazy">
+        <p class="photo-caption">তোমার সঙ্গে 💛</p>
+      </div>
+
+      <div class="photo-item">
+        <img src="images/photo3.jpg" alt="Our memory 3" loading="lazy">
+        <p class="photo-caption">ভালোবাসার স্মৃতি ✨</p>
+      </div>
+
+      <div class="photo-item">
+        <img src="images/photo4.jpg" alt="Our memory 4" loading="lazy">
+        <p class="photo-caption">তুমি আর আমি 🥰</p>
+      </div>
+
+      <div class="photo-item">
+        <img src="images/photo5.jpg" alt="Our memory 5" loading="lazy">
+        <p class="photo-caption">একসঙ্গে পথচলা 💕</p>
+      </div>
+
+      <div class="photo-item">
+        <img src="images/photo6.jpg" alt="Our memory 6" loading="lazy">
+        <p class="photo-caption">মনের মতো মানুষ ❤️</p>
+      </div>
+
+      <div class="photo-item">
+        <img src="images/photo7.jpg" alt="Our memory 7" loading="lazy">
+        <p class="photo-caption">আরও অনেক স্মৃতি 💫</p>
+      </div>
+
+      <div class="photo-item">
+        <img src="images/photo8.jpg" alt="Our memory 8" loading="lazy">
+        <p class="photo-caption">আমাদের ছোট্ট পৃথিবী 💛</p>
+      </div>
+
+      <div class="photo-item">
+        <img src="images/photo9.jpg" alt="Our memory 9" loading="lazy">
+        <p class="photo-caption">চিরদিনের ভালোবাসা ♾️</p>
+      </div>
     </div>
-  </div>
-</section>
+
+    <p class="note">
+      ছবিগুলো images ফোল্ডারে photo1.jpg থেকে photo9.jpg নামে রাখবে।
+    </p>
+  </section>
+
+  <!-- FINAL WISH -->
+  <section>
+    <div class="panel">
+      <h2>Forever & Always ❤️</h2>
+
+      <p class="subtitle">
+        Happy Birthday, My Dear Husband! 💛<br>
+        তোমার জীবনের প্রতিটি দিন আনন্দে ভরে উঠুক।
+        আমাদের ভালোবাসা আরও গভীর হোক, আর একসঙ্গে কাটানো
+        প্রতিটি মুহূর্ত হয়ে উঠুক নতুন একটি সুন্দর স্মৃতি।
+      </p>
+
+      <div class="gold-line"></div>
+      <p style="font-size:24px;color:var(--light-gold);">
+        তুমি আমার আজ, তুমি আমার আগামী। ❤️
+      </p>
+
+      <p class="note">With all my love, forever yours — এশা 💌</p>
+
+      <button class="btn" onclick="launchFireworks()">
+        ✨ Make a Birthday Wish
+      </button>
+    </div>
+  </section>
+</main>
 
 <footer>
-  <p class="gold-text" style="font-size:28px">
-    শুভ জন্মদিন, আমার সুখের ঠিকানা! ✨
-  </p>
-
-  <p>
-    তোমার হাসি যেন কখনো মলিন না হয়।<br>
-    তোমার হাতটা যেন সারাজীবন ধরে রাখতে পারি। 💍
-  </p>
-
-  <p style="margin-top:18px">
-    Made with endless love by Esha ♡
-  </p>
+  Made with endless love ❤️<br>
+  For the most special person in my life.
 </footer>
 
 <script>
-/* SMOOTH SCROLL */
-function goTo(id) {
-  document.getElementById(id).scrollIntoView({
-    behavior: "smooth"
-  });
-}
-
-/* COUNTDOWN TO JANUARY 3 */
+/* COUNTDOWN: JANUARY 3 */
 function getNextBirthday() {
   const now = new Date();
   let year = now.getFullYear();
@@ -625,176 +639,134 @@ function getNextBirthday() {
   return birthday;
 }
 
+let targetBirthday = getNextBirthday();
+
 function updateCountdown() {
   const now = new Date();
-  const isBirthday =
-    now.getMonth() === 0 && now.getDate() === 3;
 
-  if (isBirthday) {
+  if (now >= targetBirthday) {
     document.getElementById("countdownMessage").textContent =
-      "আজ তোমার জন্মদিন! শুভ জন্মদিন, আমার রাজপুত্র! ✨";
+      "শুভ জন্মদিন, আমার প্রিয় মানুষ! আজ তোমার দিন। ❤️";
 
-    document.getElementById("countdown").style.display = "none";
+    document.getElementById("days").textContent = "00";
+    document.getElementById("hours").textContent = "00";
+    document.getElementById("minutes").textContent = "00";
+    document.getElementById("seconds").textContent = "00";
+
     return;
   }
 
-  const difference = getNextBirthday() - now;
+  const difference = targetBirthday.getTime() - now.getTime();
 
-  document.getElementById("countdownMessage").textContent =
-    "তোমার বিশেষ দিনের জন্য আর মাত্র...";
+  const days = Math.floor(difference / (1000 * 60 * 60 * 24));
+  const hours = Math.floor((difference / (1000 * 60 * 60)) % 24);
+  const minutes = Math.floor((difference / (1000 * 60)) % 60);
+  const seconds = Math.floor((difference / 1000) % 60);
 
-  document.getElementById("countdown").style.display = "flex";
-
-  document.getElementById("days").textContent =
-    String(Math.floor(difference / 86400000)).padStart(2, "0");
-
-  document.getElementById("hours").textContent =
-    String(Math.floor(difference / 3600000) % 24).padStart(2, "0");
-
-  document.getElementById("minutes").textContent =
-    String(Math.floor(difference / 60000) % 60).padStart(2, "0");
-
-  document.getElementById("seconds").textContent =
-    String(Math.floor(difference / 1000) % 60).padStart(2, "0");
+  document.getElementById("days").textContent = String(days).padStart(2, "0");
+  document.getElementById("hours").textContent = String(hours).padStart(2, "0");
+  document.getElementById("minutes").textContent = String(minutes).padStart(2, "0");
+  document.getElementById("seconds").textContent = String(seconds).padStart(2, "0");
 }
 
 updateCountdown();
 setInterval(updateCountdown, 1000);
 
-/* CANDLE CONTROLS */
+/* CANDLE EFFECTS */
 function blowCandles() {
-  document.getElementById("flame").style.display = "none";
+  document.querySelectorAll(".flame").forEach(flame => {
+    flame.style.display = "none";
+  });
 
-  document.getElementById("candleHint").textContent =
-    "তোমার সব ভালো ইচ্ছা পূরণ হোক। শুভ জন্মদিন! ✨";
+  document.getElementById("candleMessage").textContent =
+    "ইয়েই! তোমার সব মোমবাতি নিভে গেছে! ❤️ তোমার সব সুন্দর ইচ্ছা পূরণ হোক।";
 
   launchFireworks();
-  createHearts(20);
 }
 
 function relightCandles() {
-  document.getElementById("flame").style.display = "block";
+  document.querySelectorAll(".flame").forEach(flame => {
+    flame.style.display = "block";
+  });
 
-  document.getElementById("candleHint").textContent =
-    "আরেকটা ইচ্ছা করো, আমার রাজপুত্র! 🕯️";
+  document.getElementById("candleMessage").textContent =
+    "মোমবাতিগুলো আবার জ্বলে উঠেছে! এবার আরেকটা ইচ্ছা করো। 🥰";
 }
 
 /* SECRET MESSAGE */
 function revealSecret() {
-  const message = document.getElementById("secretMessage");
-  message.style.display = "block";
-  createHearts(15);
+  const secret = document.getElementById("secretMessage");
+  const button = document.getElementById("secretButton");
 
-  message.scrollIntoView({
-    behavior: "smooth",
-    block: "center"
-  });
+  secret.classList.toggle("show");
+
+  button.textContent = secret.classList.contains("show")
+    ? "Close My Secret 💌"
+    : "Open My Secret ❤️";
 }
 
-/* FLOATING GOLDEN HEARTS */
-function createHearts(amount = 5) {
-  for (let i = 0; i < amount; i++) {
-    const heart = document.createElement("div");
+/* BIRTHDAY MELODY - GENERATED WITH WEB AUDIO */
+let audioContext = null;
+let melodyTimers = [];
 
-    heart.textContent = ["💛", "✨", "♡", "🤍", "💫"][
-      Math.floor(Math.random() * 5)
+function playBirthdayMelody() {
+  stopBirthdayMelody();
+
+  try {
+    audioContext = new (window.AudioContext || window.webkitAudioContext)();
+
+    const melody = [
+      [392, 0.00], [392, 0.22], [440, 0.45], [392, 0.70],
+      [523, 0.95], [494, 1.30],
+      [392, 1.75], [392, 1.97], [440, 2.20], [392, 2.45],
+      [587, 2.70], [523, 3.05],
+      [392, 3.50], [392, 3.72], [784, 3.95], [659, 4.20],
+      [523, 4.45], [494, 4.70], [440, 4.95],
+      [698, 5.45], [698, 5.67], [659, 5.90], [523, 6.15],
+      [587, 6.40], [523, 6.75]
     ];
 
-    heart.style.position = "fixed";
-    heart.style.bottom = "-40px";
-    heart.style.left = Math.random() * 100 + "vw";
-    heart.style.fontSize = (16 + Math.random() * 20) + "px";
-    heart.style.zIndex = "20";
-    heart.style.pointerEvents = "none";
-    heart.style.animation =
-      `floatUp ${4 + Math.random() * 4}s linear forwards`;
+    melody.forEach(([frequency, time]) => {
+      const timer = setTimeout(() => {
+        if (!audioContext || audioContext.state === "closed") return;
 
-    document.body.appendChild(heart);
-    setTimeout(() => heart.remove(), 8500);
+        const oscillator = audioContext.createOscillator();
+        const gain = audioContext.createGain();
+
+        oscillator.type = "sine";
+        oscillator.frequency.value = frequency;
+
+        gain.gain.setValueAtTime(0.0001, audioContext.currentTime);
+        gain.gain.exponentialRampToValueAtTime(
+          0.18, audioContext.currentTime + 0.025
+        );
+        gain.gain.exponentialRampToValueAtTime(
+          0.0001, audioContext.currentTime + 0.32
+        );
+
+        oscillator.connect(gain);
+        gain.connect(audioContext.destination);
+
+        oscillator.start();
+        oscillator.stop(audioContext.currentTime + 0.34);
+      }, time * 1000);
+
+      melodyTimers.push(timer);
+    });
+  } catch (error) {
+    alert("তোমার ব্রাউজারে অডিও চালানো যাচ্ছে না। আবার চেষ্টা করো।");
   }
 }
 
-setInterval(() => createHearts(1), 2200);
+function stopBirthdayMelody() {
+  melodyTimers.forEach(timer => clearTimeout(timer));
+  melodyTimers = [];
 
-/* BIRTHDAY MELODY */
-let audioContext = null;
-let melodyTimer = null;
-let melodyIndex = 0;
-let melodyPlaying = false;
-
-const melody = [
-  [262, .3], [262, .3], [294, .6], [262, .6],
-  [349, .6], [330, 1],
-  [262, .3], [262, .3], [294, .6], [262, .6],
-  [392, .6], [349, 1],
-  [262, .3], [262, .3], [523, .6], [440, .6],
-  [349, .6], [330, .6], [294, 1],
-  [466, .3], [466, .3], [440, .6], [349, .6],
-  [392, .6], [349, 1]
-];
-
-function playBirthdaySong() {
-  if (melodyPlaying) return;
-
-  const AudioContextClass =
-    window.AudioContext || window.webkitAudioContext;
-
-  if (!AudioContextClass) {
-    document.getElementById("musicStatus").textContent =
-      "এই ব্রাউজারে সুরটি চালানো যাচ্ছে না।";
-    return;
+  if (audioContext && audioContext.state !== "closed") {
+    audioContext.close();
   }
 
-  if (!audioContext) {
-    audioContext = new AudioContextClass();
-  }
-
-  audioContext.resume();
-  melodyPlaying = true;
-  melodyIndex = 0;
-
-  document.getElementById("musicStatus").textContent =
-    "তোমার জন্য জন্মদিনের সুর বাজছে। 🎶";
-
-  playNextNote();
-}
-
-function playNextNote() {
-  if (!melodyPlaying) return;
-
-  if (melodyIndex >= melody.length) melodyIndex = 0;
-
-  const [frequency, duration] = melody[melodyIndex];
-  const oscillator = audioContext.createOscillator();
-  const gain = audioContext.createGain();
-
-  oscillator.type = "sine";
-  oscillator.frequency.value = frequency;
-
-  gain.gain.setValueAtTime(.0001, audioContext.currentTime);
-  gain.gain.exponentialRampToValueAtTime(
-    .12, audioContext.currentTime + .03
-  );
-  gain.gain.exponentialRampToValueAtTime(
-    .0001, audioContext.currentTime + duration * .85
-  );
-
-  oscillator.connect(gain);
-  gain.connect(audioContext.destination);
-
-  oscillator.start();
-  oscillator.stop(audioContext.currentTime + duration);
-
-  melodyIndex++;
-  melodyTimer = setTimeout(playNextNote, duration * 1000);
-}
-
-function stopBirthdaySong() {
-  melodyPlaying = false;
-  clearTimeout(melodyTimer);
-
-  document.getElementById("musicStatus").textContent =
-    "সুর থেমেছে, কিন্তু ভালোবাসা থামবে না। 💛";
+  audioContext = null;
 }
 
 /* GOLDEN FIREWORKS */
@@ -802,81 +774,114 @@ const canvas = document.getElementById("fireworks");
 const ctx = canvas.getContext("2d");
 
 let particles = [];
-let fireworksRunning = false;
+let animationRunning = false;
 
 function resizeCanvas() {
-  canvas.width = window.innerWidth;
-  canvas.height = window.innerHeight;
+  const dpr = Math.min(window.devicePixelRatio || 1, 2);
+
+  canvas.width = window.innerWidth * dpr;
+  canvas.height = window.innerHeight * dpr;
+
+  canvas.style.width = window.innerWidth + "px";
+  canvas.style.height = window.innerHeight + "px";
+
+  ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
 }
 
-resizeCanvas();
 window.addEventListener("resize", resizeCanvas);
+resizeCanvas();
+
+function createBurst(x, y) {
+  const count = 55;
+
+  for (let i = 0; i < count; i++) {
+    const angle = (Math.PI * 2 * i) / count;
+    const speed = 1 + Math.random() * 4;
+
+    particles.push({
+      x: x,
+      y: y,
+      vx: Math.cos(angle) * speed,
+      vy: Math.sin(angle) * speed,
+      life: 60 + Math.random() * 35,
+      maxLife: 95,
+      size: 1.5 + Math.random() * 2.5,
+      color: ["#ffe9a8", "#e8c56b", "#fff4d6", "#c9942e"][
+        Math.floor(Math.random() * 4)
+      ]
+    });
+  }
+}
 
 function launchFireworks() {
-  const colors = ["#d4af37", "#fff0a6", "#ffffff", "#b78b35"];
+  createBurst(
+    window.innerWidth * (0.2 + Math.random() * 0.6),
+    window.innerHeight * (0.15 + Math.random() * 0.45)
+  );
 
-  for (let i = 0; i < 5; i++) {
-    const x = Math.random() * canvas.width;
-    const y = Math.random() * canvas.height * .55;
-
-    for (let j = 0; j < 45; j++) {
-      const angle = Math.PI * 2 * j / 45;
-      const speed = 1 + Math.random() * 4;
-
-      particles.push({
-        x, y,
-        vx: Math.cos(angle) * speed,
-        vy: Math.sin(angle) * speed,
-        life: 85,
-        color: colors[Math.floor(Math.random() * colors.length)]
-      });
-    }
-  }
-
-  if (!fireworksRunning) {
-    fireworksRunning = true;
-    animateFireworks();
+  if (!animationRunning) {
+    animationRunning = true;
+    requestAnimationFrame(animateFireworks);
   }
 }
 
 function animateFireworks() {
-  ctx.clearRect(0, 0, canvas.width, canvas.height);
+  ctx.clearRect(0, 0, window.innerWidth, window.innerHeight);
+
+  particles = particles.filter(p => p.life > 0);
 
   particles.forEach(p => {
     p.x += p.vx;
     p.y += p.vy;
-    p.vy += .025;
+    p.vy += 0.025;
+    p.vx *= 0.99;
+    p.vy *= 0.99;
     p.life--;
 
-    ctx.globalAlpha = Math.max(0, p.life / 85);
+    ctx.globalAlpha = Math.max(0, p.life / p.maxLife);
     ctx.fillStyle = p.color;
-    ctx.shadowBlur = 10;
+    ctx.shadowBlur = 12;
     ctx.shadowColor = p.color;
 
     ctx.beginPath();
-    ctx.arc(p.x, p.y, 2, 0, Math.PI * 2);
+    ctx.arc(p.x, p.y, p.size, 0, Math.PI * 2);
     ctx.fill();
   });
 
   ctx.globalAlpha = 1;
   ctx.shadowBlur = 0;
-  particles = particles.filter(p => p.life > 0);
 
   if (particles.length > 0) {
     requestAnimationFrame(animateFireworks);
   } else {
-    fireworksRunning = false;
-    ctx.clearRect(0, 0, canvas.width, canvas.height);
+    animationRunning = false;
+    ctx.clearRect(0, 0, window.innerWidth, window.innerHeight);
   }
 }
 
-/* AUTOMATIC BIRTHDAY CELEBRATION */
-const today = new Date();
+/* FLOATING GOLDEN HEARTS */
+function createFloatingHeart() {
+  const heart = document.createElement("div");
 
-if (today.getMonth() === 0 && today.getDate() === 3) {
-  setTimeout(launchFireworks, 1000);
-  setTimeout(() => createHearts(20), 1500);
+  heart.className = "heart";
+  heart.textContent = Math.random() > 0.5 ? "♥" : "♡";
+  heart.style.left = Math.random() * 100 + "vw";
+  heart.style.fontSize = (12 + Math.random() * 22) + "px";
+
+  const duration = 7 + Math.random() * 8;
+  heart.style.animationDuration = duration + "s";
+
+  document.body.appendChild(heart);
+
+  setTimeout(() => heart.remove(), duration * 1000);
 }
+
+setInterval(createFloatingHeart, 900);
+
+/* LITTLE CELEBRATION WHEN PAGE OPENS */
+setTimeout(() => {
+  launchFireworks();
+}, 900);
 </script>
 
 </body>
