@@ -6,914 +6,200 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Happy Birthday My Love ❤️</title>
 
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Poppins:wght@300;400;500;600&family=Dancing+Script:wght@500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;600&family=Dancing+Script:wght@500;700&display=swap" rel="stylesheet">
 
 <style>
-:root {
-  --pink: #d99ca5;
-  --deep: #925d68;
-  --cream: #fff8f0;
-  --gold: #c49a62;
-  --text: #674c51;
-}
-
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-}
-
-html {
-  scroll-behavior: smooth;
-}
-
-body {
-  background: var(--cream);
-  color: var(--text);
-  font-family: 'Poppins', sans-serif;
-  overflow-x: hidden;
-}
-
-section {
-  min-height: 100vh;
-  padding: 75px 20px;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  text-align: center;
-  position: relative;
-}
-
-h1, h2 {
-  font-family: 'Playfair Display', serif;
-}
-
-.script {
-  font-family: 'Dancing Script', cursive;
-}
-
-.eyebrow {
-  color: var(--gold);
-  letter-spacing: 4px;
-  font-size: 11px;
-  text-transform: uppercase;
-  margin-bottom: 18px;
-}
-
-.small-heart {
-  color: #cf8190;
-}
-
-/* FIRST PAGE */
-
-#home {
-  background:
-    radial-gradient(circle at 15% 20%, #f9dce0 0, transparent 35%),
-    radial-gradient(circle at 85% 85%, #f4e0c8 0, transparent 35%),
-    linear-gradient(135deg, #fff8f3, #f9e9e8, #fff5e9);
-  overflow: hidden;
-}
-
-.hero-card {
-  width: 100%;
-  max-width: 700px;
-  padding: 55px 25px;
-  border: 1px solid rgba(196,154,98,.55);
-  border-radius: 5px;
-  outline: 1px solid rgba(196,154,98,.25);
-  outline-offset: 8px;
-  background: rgba(255,255,255,.48);
-  backdrop-filter: blur(8px);
-  box-shadow: 0 20px 60px rgba(120,75,75,.10);
-  animation: fadeUp 1.2s ease;
-}
-
-.hero-top {
-  font-size: 14px;
-  color: var(--gold);
-  letter-spacing: 5px;
-  margin-bottom: 25px;
-}
-
-.hero-title {
-  color: var(--deep);
-  font-size: clamp(39px, 9vw, 75px);
-  line-height: 1.15;
-}
-
-.hero-name {
-  font-family: 'Dancing Script', cursive;
-  color: #b66f7d;
-  font-size: clamp(35px, 8vw, 57px);
-  margin-top: 15px;
-}
-
-.hero-divider {
-  width: 100px;
-  height: 1px;
-  background: var(--gold);
-  margin: 28px auto;
-}
-
-.hero-text {
-  font-size: 13px;
-  line-height: 2;
-  color: #886a6d;
-}
-
-.hero-heart {
-  font-size: 32px;
-  margin: 22px 0;
-  animation: heartbeat 1.5s infinite;
-}
-
-.btn {
-  display: inline-block;
-  padding: 13px 30px;
-  margin-top: 25px;
-  border: none;
-  border-radius: 30px;
-  text-decoration: none;
-  background: linear-gradient(120deg, #b97883, #d69da3);
-  color: white;
-  font-family: 'Poppins', sans-serif;
-  font-size: 13px;
-  letter-spacing: 1px;
-  cursor: pointer;
-  box-shadow: 0 8px 20px #b9788330;
-  transition: .3s;
-}
-
-.btn:hover {
-  transform: translateY(-4px);
-  box-shadow: 0 12px 25px #b9788340;
-}
-
-.scroll-hint {
-  position: absolute;
-  bottom: 20px;
-  font-size: 11px;
-  color: #a47c7f;
-  letter-spacing: 2px;
-}
-
-/* MEMORIES */
-
-#memories {
-  background: linear-gradient(180deg, #fff8f3, #f9e9e9);
-}
-
-.section-heading {
-  font-size: clamp(37px, 8vw, 53px);
-  color: var(--deep);
-  margin-bottom: 12px;
-}
-
-.section-subtitle {
-  font-size: 13px;
-  color: #9d7779;
-  margin-bottom: 35px;
-  line-height: 1.8;
-}
-
-.gallery {
-  width: 100%;
-  max-width: 1050px;
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 17px;
-}
-
-.photo-card {
-  padding: 8px;
-  background: white;
-  border: 1px solid #ead5d0;
-  box-shadow: 0 8px 25px #8b5d5d15;
-  border-radius: 8px;
-  transition: .4s;
-  overflow: hidden;
-}
-
-.photo-card:hover {
-  transform: translateY(-8px) rotate(-1deg);
-}
-
-.photo-card img {
-  display: block;
-  width: 100%;
-  height: 260px;
-  object-fit: cover;
-  border-radius: 4px;
-}
-
-.photo-caption {
-  padding: 12px 4px 6px;
-  font-family: 'Dancing Script', cursive;
-  font-size: 21px;
-  color: #a76d78;
-}
-
-/* LOVE LETTER */
-
-#letter {
-  background:
-    radial-gradient(circle at 10% 10%, #f9dfe0, transparent 35%),
-    linear-gradient(135deg, #fff9f3, #f6e6dc);
-}
-
-.letter-card {
-  max-width: 700px;
-  width: 100%;
-  padding: 45px 30px;
-  background: rgba(255,255,255,.78);
-  border: 1px solid #e6c6bd;
-  box-shadow: 0 15px 45px #9e6b6b18;
-  border-radius: 8px;
-}
-
-.letter-card h2 {
-  font-family: 'Dancing Script', cursive;
-  font-size: 42px;
-  color: #ae7380;
-  margin-bottom: 25px;
-}
-
-.letter-card p {
-  font-size: 14px;
-  line-height: 2.3;
-  color: #765e61;
-  margin-bottom: 17px;
-}
-
-.signature {
-  font-family: 'Dancing Script', cursive;
-  color: #b16e7b;
-  font-size: 30px;
-  margin-top: 25px;
-}
-
-/* BIRTHDAY CANDLE */
-
-#birthday {
-  background:
-    radial-gradient(circle at 50% 20%, #f9dce0, transparent 40%),
-    linear-gradient(145deg, #fff8f0, #f6e5e5);
-}
-
-.cake-area {
-  position: relative;
-  margin: 35px auto 25px;
-  width: 210px;
-  height: 225px;
-}
-
-.cake {
-  position: absolute;
-  bottom: 0;
-  left: 10px;
-  width: 190px;
-  height: 115px;
-  border-radius: 12px 12px 20px 20px;
-  background: linear-gradient(180deg, #f7d5d1 0%, #f1b8b7 55%, #d99096 56%, #d99096 100%);
-  box-shadow: 0 12px 20px #8c626225;
-}
-
-.cake::before {
-  content: "";
-  position: absolute;
-  top: -16px;
-  left: 0;
-  width: 100%;
-  height: 32px;
-  background: #fff0e9;
-  border-radius: 50%;
-}
-
-.cake::after {
-  content: "♥  ♥  ♥";
-  position: absolute;
-  top: 45px;
-  left: 0;
-  width: 100%;
-  color: #fff4e9;
-  font-size: 19px;
-  letter-spacing: 12px;
-}
-
-.candle-stick {
-  position: absolute;
-  bottom: 112px;
-  left: 98px;
-  height: 65px;
-  width: 15px;
-  background: repeating-linear-gradient(
-    45deg,
-    #fff0d8,
-    #fff0d8 7px,
-    #d9a1a0 7px,
-    #d9a1a0 12px
-  );
-  border-radius: 4px;
-  z-index: 2;
-}
-
-#flame {
-  position: absolute;
-  bottom: 174px;
-  left: 94px;
-  font-size: 27px;
-  z-index: 3;
-  transform-origin: bottom center;
-  animation: flicker .5s infinite alternate;
-  transition: .5s;
-}
-
-#flame.off {
-  opacity: 0;
-  transform: scale(.1) translateY(-25px);
-  animation: none;
-}
-
-.cake-heading {
-  font-size: clamp(34px, 7vw, 47px);
-  color: var(--deep);
-}
-
-.cake-instruction {
-  font-size: 13px;
-  line-height: 2;
-  color: #927275;
-  margin: 12px auto;
-  max-width: 350px;
-}
-
-#wishMessage {
-  display: none;
-  color: #b16e7b;
-  font-family: 'Dancing Script', cursive;
-  font-size: 32px;
-  margin: 20px;
-  animation: fadeUp 1s ease;
-}
-
-#nextButton {
-  display: none;
-}
-
-/* FINAL PAGE */
-
-#final {
-  background:
-    radial-gradient(circle at 50% 30%, #f6dadd, transparent 45%),
-    linear-gradient(135deg, #fff7ef, #f7e5e7);
-}
-
-.final-card {
-  max-width: 680px;
-  width: 100%;
-  padding: 50px 25px;
-  background: #ffffffa8;
-  border: 1px solid #dfc3b2;
-  border-radius: 8px;
-}
-
-.final-card h1 {
-  font-size: clamp(38px, 8vw, 58px);
-  color: #a66576;
-  margin-bottom: 20px;
-}
-
-.final-card p {
-  font-size: 14px;
-  line-height: 2.2;
-  color: #85696d;
-}
-
-.final-love {
-  font-family: 'Dancing Script', cursive;
-  color: #b16e7b;
-  font-size: 37px;
-  margin-top: 25px;
-}
-
-/* HEARTS */
-
-.floating-heart {
-  position: fixed;
-  bottom: -30px;
-  color: #cf8d99;
-  opacity: .55;
-  pointer-events: none;
-  animation: floatUp 7s linear forwards;
-  z-index: 10;
-}
-
-@keyframes floatUp {
-  to {
-    transform: translateY(-110vh) rotate(360deg);
-    opacity: 0;
-  }
-}
-
-@keyframes heartbeat {
-  50% { transform: scale(1.25); }
-}
-
-@keyframes flicker {
-  from { transform: rotate(-5deg) scale(1); }
-  to { transform: rotate(5deg) scale(1.12); }
-}
-
-@keyframes fadeUp {
-  from { opacity: 0; transform: translateY(25px); }
-  to { opacity: 1; transform: translateY(0); }
-}
-
-footer {
-  padding: 22px;
-  text-align: center;
-  font-size: 11px;
-  color: #a27b7e;
-  background: #fff5ef;
-}
-
-/* MOBILE */
-
-@media(max-width:650px) {
-  section {
-    padding: 65px 17px;
-  }
-
-  .hero-card {
-    padding: 45px 18px;
-  }
-
-  .gallery {
-    grid-template-columns: repeat(2, 1fr);
-    gap: 10px;
-  }
-
-  .photo-card {
-    padding: 5px;
-  }
-
-  .photo-card img {
-    height: 210px;
-  }
-
-  .photo-caption {
-    font-size: 18px;
-  }
-
-  .letter-card {
-    padding: 35px 20px;
-  }
-}
-
-@media(max-width:370px) {
-  .gallery {
-    grid-template-columns: 1fr;
-  }
-
-  .photo-card img {
-    height: 300px;
-  }
-}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Poppins,sans-serif;color:#674c51;background:#fff8f0}
+section{min-height:100vh;padding:65px 18px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+h1,h2{font-family:"Playfair Display",serif}
+.script,.name,.caption,.signature{font-family:"Dancing Script",cursive}
+#home,#letter,#birthday,#final{background:linear-gradient(135deg,#fff8f3,#f4dfe4,#fff5e9)}
+#memories{background:linear-gradient(#fff8f3,#f9e9e9)}
+.card{max-width:700px;width:100%;padding:40px 24px;background:#ffffffbd;border:1px solid #dfc3b2;border-radius:8px;box-shadow:0 15px 45px #9e6b6b18}
+.eyebrow{font-size:11px;letter-spacing:4px;color:#c49a62;margin-bottom:18px}
+h1{font-size:clamp(38px,8vw,68px);color:#925d68;line-height:1.2}
+.name{font-size:clamp(32px,7vw,52px);color:#b66f7d;margin:18px 0}
+p{font-size:14px;line-height:2;margin:16px 0}
+.btn{display:inline-block;border:0;border-radius:30px;padding:13px 25px;margin-top:20px;background:linear-gradient(120deg,#b97883,#d69da3);color:white;text-decoration:none;cursor:pointer;font:inherit;font-size:13px}
+.heart{font-size:30px;margin:18px;animation:pulse 1.3s infinite}
+@keyframes pulse{50%{transform:scale(1.2)}}
+.gallery{width:100%;max-width:1000px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}
+.photo{padding:7px;background:white;border:1px solid #ead5d0;border-radius:8px;box-shadow:0 8px 20px #8b5d5d15}
+.photo img{display:block;width:100%;height:250px;object-fit:cover;border-radius:4px}
+.caption{padding:10px 2px;color:#a76d78;font-size:21px}
+.letter h2{font-family:"Dancing Script",cursive;color:#ae7380;font-size:38px}
+.signature{font-size:30px;color:#b16e7b;margin-top:25px}
+.cake-area{position:relative;width:210px;height:205px;margin:30px auto 15px}
+.cake{position:absolute;bottom:0;left:10px;width:190px;height:110px;border-radius:12px 12px 20px 20px;background:linear-gradient(#f7d5d1 0 45%,#d99096 46%);box-shadow:0 12px 20px #8c626225}
+.cake:before{content:"";position:absolute;top:-15px;width:100%;height:30px;background:#fff0e9;border-radius:50%}
+.cake:after{content:"♥  ♥  ♥";position:absolute;top:43px;width:100%;color:white;font-size:18px;letter-spacing:8px}
+.candle{position:absolute;bottom:108px;left:98px;width:15px;height:62px;background:repeating-linear-gradient(45deg,#fff0d8 0 7px,#d9a1a0 7px 12px);border-radius:4px;z-index:2}
+#flame{position:absolute;bottom:166px;left:91px;font-size:30px;z-index:3;animation:flicker .5s infinite alternate}
+@keyframes flicker{to{transform:rotate(8deg) scale(1.1)}}
+#message,#next{display:none}
+footer{text-align:center;padding:22px;background:#fff5ef;color:#a27b7e;font-size:12px}
+@media(max-width:650px){.gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.photo img{height:210px}.card{padding:32px 18px}}
+@media(max-width:370px){.gallery{grid-template-columns:1fr}.photo img{height:290px}}
 </style>
 </head>
 
 <body>
 
-<!-- PAGE 1: HOME -->
-
 <section id="home">
-
-  <div class="hero-card">
-
-    <div class="hero-top">A SPECIAL DAY FOR SOMEONE SPECIAL</div>
-
-    <h1 class="hero-title">
-      Happy Birthday<br>
-      My Love
-    </h1>
-
-    <div class="hero-heart">❤️</div>
-
-    <div class="hero-name">
-      Shahadat Hossain Topu
-    </div>
-
-    <div class="hero-divider"></div>
-
-    <p class="hero-text">
-      To the person who makes my world beautiful.<br>
-      Today is all about celebrating you.
-    </p>
-
-    <a href="#memories" class="btn">
-      Explore Our Memories ♡
-    </a>
-
+  <div class="card">
+    <div class="eyebrow">A SPECIAL DAY FOR SOMEONE SPECIAL</div>
+    <h1>Happy Birthday<br>My Love</h1>
+    <div class="heart">❤️</div>
+    <div class="name">Shahadat Hossain Topu</div>
+    <p>To the person who makes my world beautiful.<br>Today is all about celebrating you.</p>
+    <a class="btn" href="#memories">Explore Our Memories ♡</a>
   </div>
-
-  <div class="scroll-hint">SCROLL TO DISCOVER ↓</div>
-
 </section>
-
-
-<!-- PAGE 2: OUR MEMORIES -->
 
 <section id="memories">
-
   <div class="eyebrow">A LITTLE PIECE OF FOREVER</div>
-
-  <h2 class="section-heading">Our Memories</h2>
-
-  <p class="section-subtitle">
-    Every picture holds a story.<br>
-    Every moment with you is special. ❤️
-  </p>
+  <h1>Our Memories</h1>
+  <p>Every picture holds a story.<br>Every moment with you is special. ❤️</p>
 
   <div class="gallery">
-
-    <div class="photo-card">
-      <img src="images/photo1.jpg" alt="Our memory 1">
-      <div class="photo-caption">My Favorite Person ♡</div>
-    </div>
-
-    <div class="photo-card">
-      <img src="images/photo2.jpg" alt="Our memory 2">
-      <div class="photo-caption">Together Forever</div>
-    </div>
-
-    <div class="photo-card">
-      <img src="images/photo3.jpg" alt="Our memory 3">
-      <div class="photo-caption">Beautiful Moments</div>
-    </div>
-
-    <div class="photo-card">
-      <img src="images/photo4.jpg" alt="Our memory 4">
-      <div class="photo-caption">Our Special Day</div>
-    </div>
-
-    <div class="photo-card">
-      <img src="images/photo5.jpg" alt="Our memory 5">
-      <div class="photo-caption">Little Happiness</div>
-    </div>
-
-    <div class="photo-card">
-      <img src="images/photo6.jpg" alt="Our memory 6">
-      <div class="photo-caption">My Forever Love</div>
-    </div>
-
-    <div class="photo-card">
-      <img src="images/photo7.jpg" alt="Our memory 7">
-      <div class="photo-caption">You & Me</div>
-    </div>
-
-    <div class="photo-card">
-      <img src="images/photo8.jpg" alt="Our memory 8">
-      <div class="photo-caption">My Happy Place</div>
-    </div>
-
-    <div class="photo-card">
-      <img src="images/photo9.jpg" alt="Our memory 9">
-      <div class="photo-caption">Forever Us ❤️</div>
-    </div>
-
+    <div class="photo"><img src="photo1.jpg" alt="Our memory 1"><div class="caption">My Favorite Person ♡</div></div>
+    <div class="photo"><img src="photo2.jpg" alt="Our memory 2"><div class="caption">Together Forever</div></div>
+    <div class="photo"><img src="photo3.jpg" alt="Our memory 3"><div class="caption">Beautiful Moments</div></div>
+    <div class="photo"><img src="photo4.jpg" alt="Our memory 4"><div class="caption">Our Special Day</div></div>
+    <div class="photo"><img src="photo5.jpg" alt="Our memory 5"><div class="caption">Little Happiness</div></div>
+    <div class="photo"><img src="photo6.jpg" alt="Our memory 6"><div class="caption">My Forever Love</div></div>
+    <div class="photo"><img src="photo7.jpg" alt="Our memory 7"><div class="caption">You & Me</div></div>
+    <div class="photo"><img src="photo8.jpg" alt="Our memory 8"><div class="caption">My Happy Place</div></div>
+    <div class="photo"><img src="photo9.jpg" alt="Our memory 9"><div class="caption">Forever Us ❤️</div></div>
   </div>
 
-  <a href="#letter" class="btn">A Letter For You 💌</a>
-
+  <a class="btn" href="#letter">A Letter For You 💌</a>
 </section>
-
-
-<!-- PAGE 3: LOVE LETTER -->
 
 <section id="letter">
-
-  <div class="eyebrow">WORDS FROM MY HEART</div>
-
-  <div class="letter-card">
-
+  <div class="card letter">
+    <div class="eyebrow">WORDS FROM MY HEART</div>
     <h2>To My Dearest Love,</h2>
-
-    <p>
-      Happy Birthday, my love! ❤️
-    </p>
-
-    <p>
-      I don't know how to explain how much you mean to me.
-      You are not just my favorite person, you are my peace,
-      my happiness, and my forever.
-    </p>
-
-    <p>
-      Every moment with you becomes a beautiful memory.
-      Even when distance keeps us apart, my heart is always
-      right beside you.
-    </p>
-
-    <p>
-      I wish you endless happiness, good health, success
-      and all the beautiful things life has to offer.
-      May Allah protect you and fulfill all your dreams.
-    </p>
-
-    <p>
-      I want to celebrate every birthday with you,
-      hold your hand through every season of life,
-      and keep choosing you again and again.
-    </p>
-
-    <p>
-      You are my today, my tomorrow, and my forever.
-      I love you more than words can ever express.
-    </p>
-
-    <div class="signature">
-      Forever Yours, Esha ❤️
-    </div>
-
+    <p>Happy Birthday, my love! ❤️</p>
+    <p>I don't know how to explain how much you mean to me. You are not just my favorite person, you are my peace, my happiness, and my forever.</p>
+    <p>Every moment with you becomes a beautiful memory. Even when distance keeps us apart, my heart is always right beside you.</p>
+    <p>I wish you endless happiness, good health, success and all the beautiful things life has to offer. May Allah protect you and fulfill all your dreams.</p>
+    <p>I want to celebrate every birthday with you, hold your hand through every season of life, and keep choosing you again and again.</p>
+    <p>You are my today, my tomorrow, and my forever. I love you more than words can ever express.</p>
+    <div class="signature">Forever Yours, Esha ❤️</div>
   </div>
-
-  <a href="#birthday" class="btn">
-    One More Surprise 🎂
-  </a>
-
+  <a class="btn" href="#birthday">One More Surprise 🎂</a>
 </section>
-
-
-<!-- PAGE 4: BIRTHDAY CAKE AND CANDLE -->
 
 <section id="birthday">
-
   <div class="eyebrow">MAKE A SPECIAL WISH</div>
-
-  <h2 class="cake-heading">A Birthday Wish For You</h2>
-
-  <p class="cake-instruction" id="blowText">
-    Close your eyes, make a wish,<br>
-    and blow out the candle! ❤️
-  </p>
-
+  <h1>A Birthday Wish For You</h1>
+  <p id="instruction">Close your eyes, make a wish,<br>and blow out the candle! ❤️</p>
   <div class="cake-area">
-
     <div id="flame">🔥</div>
-
-    <div class="candle-stick"></div>
-
+    <div class="candle"></div>
     <div class="cake"></div>
-
   </div>
-
-  <button class="btn" id="micButton" onclick="startBlowing()">
-    🎤 Enable Microphone & Blow
-  </button>
-
-  <p id="wishMessage">
-    ✨ Your Wish Has Come True! ❤️
-  </p>
-
-  <button class="btn" id="nextButton"
-          onclick="location.href='#final'">
-    Continue To Your Surprise ❤️
-  </button>
-
+  <button class="btn" id="blowButton">🎂 Blow Out the Candle</button>
+  <p id="message" class="signature">✨ Your Wish Has Come True! ❤️</p>
+  <button class="btn" id="next">Continue To Your Surprise ❤️</button>
 </section>
-
-
-<!-- PAGE 5: FINAL WISH -->
 
 <section id="final">
-
-  <div class="final-card">
-
+  <div class="card">
     <div class="eyebrow">WITH ALL MY LOVE</div>
-
     <h1>Happy Birthday<br>My Love! ❤️</h1>
-
-    <p>
-      Shahadat Hossain Topu,
-      may your smile never fade,
-      may your dreams come true,
-      and may every day bring you happiness.
-    </p>
-
-    <p style="margin-top:20px;">
-      No matter how many miles separate us,
-      you will always have my heart.
-      I can't wait to make many more beautiful memories
-      together.
-    </p>
-
-    <div class="final-love">
-      I Love You Forever! 💗
-    </div>
-
-    <div style="font-size:35px;margin-top:20px;">
-      ♡ ♡ ♡
-    </div>
-
+    <p>Shahadat Hossain Topu, may your smile never fade, may your dreams come true, and may every day bring you happiness.</p>
+    <p>No matter how many miles separate us, you will always have my heart. I can't wait to make many more beautiful memories together.</p>
+    <div class="signature">I Love You Forever! 💗</div>
+    <div class="heart">♡ ♡ ♡</div>
   </div>
-
 </section>
 
-
-<footer>
-  Made With Love By Esha ❤️
-</footer>
-
+<footer>Made With Love By Esha ❤️</footer>
 
 <script>
+const flame = document.getElementById("flame");
+const button = document.getElementById("blowButton");
 
-/* FLOATING HEART ANIMATION */
-
-function createHeart() {
-
-  const heart = document.createElement("div");
-
-  heart.className = "floating-heart";
-
-  heart.innerHTML = Math.random() > 0.5 ? "♥" : "♡";
-
-  heart.style.left = Math.random() * 100 + "vw";
-
-  heart.style.fontSize = (14 + Math.random() * 20) + "px";
-
-  heart.style.animationDuration = (5 + Math.random() * 4) + "s";
-
-  document.body.appendChild(heart);
-
-  setTimeout(() => heart.remove(), 9000);
-}
-
-setInterval(createHeart, 700);
-
-
-/* BLOW TO EXTINGUISH CANDLE */
-
-let audioContext;
-let microphoneStream;
-let analyser;
-let animationFrame;
-let blowStart = 0;
-let isBlown = false;
-
-async function startBlowing() {
-
-  if (!navigator.mediaDevices ||
-      !navigator.mediaDevices.getUserMedia) {
-
-    document.getElementById("blowText").innerText =
-      "Please open this website in Safari using HTTPS.";
-
-    return;
-  }
-
-  const button = document.getElementById("micButton");
-
-  const status = document.getElementById("blowText");
-
+button.addEventListener("click", async () => {
   button.disabled = true;
-  button.innerText = "Connecting Microphone...";
+  button.textContent = "Listening for your wish... 💗";
 
   try {
-
-    microphoneStream =
-      await navigator.mediaDevices.getUserMedia({
-        audio: true
-      });
-
-    audioContext = new (window.AudioContext ||
-                       window.webkitAudioContext)();
-
-    if (audioContext.state === "suspended") {
-      await audioContext.resume();
+    if (!navigator.mediaDevices?.getUserMedia) {
+      throw new Error("Microphone unavailable");
     }
 
-    analyser = audioContext.createAnalyser();
-
+    const stream = await navigator.mediaDevices.getUserMedia({audio:true});
+    const context = new (window.AudioContext || window.webkitAudioContext)();
+    const analyser = context.createAnalyser();
     analyser.fftSize = 2048;
-
-    const microphone =
-      audioContext.createMediaStreamSource(microphoneStream);
-
-    microphone.connect(analyser);
-
-    status.innerText =
-      "Microphone is ready! Now blow towards your phone 💨";
-
-    button.innerText = "Listening... 💗";
-
+    context.createMediaStreamSource(stream).connect(analyser);
     const data = new Uint8Array(analyser.fftSize);
+    let started = 0;
 
-    function detectBlow() {
+    document.getElementById("instruction").textContent =
+      "Microphone ready! Blow towards your phone 💨";
 
-      if (isBlown) return;
-
+    function listen() {
       analyser.getByteTimeDomainData(data);
-
       let sum = 0;
-
-      for (let i = 0; i < data.length; i++) {
-
-        const value = (data[i] - 128) / 128;
-
-        sum += value * value;
-
-      }
-
-      const volume = Math.sqrt(sum / data.length);
+      for (const n of data) sum += ((n-128)/128)**2;
+      const volume = Math.sqrt(sum/data.length);
 
       if (volume > 0.055) {
-
-        if (blowStart === 0) {
-          blowStart = Date.now();
-        }
-
-        if (Date.now() - blowStart > 350) {
-
-          extinguishCandle();
-
+        if (!started) started = Date.now();
+        if (Date.now()-started > 350) {
+          finish();
           return;
-
         }
-
       } else {
-
-        blowStart = 0;
-
+        started = 0;
       }
-
-      animationFrame = requestAnimationFrame(detectBlow);
-
+      requestAnimationFrame(listen);
     }
 
-    detectBlow();
+    function finish() {
+      flame.style.display = "none";
+      document.getElementById("instruction").textContent =
+        "May all your dreams come true, my love! 💕";
+      document.getElementById("message").style.display = "block";
+      document.getElementById("next").style.display = "inline-block";
+      stream.getTracks().forEach(t => t.stop());
+      context.close();
+    }
 
+    listen();
   } catch (error) {
-
     button.disabled = false;
-
-    button.innerText = "🎤 Try Microphone Again";
-
-    status.innerText =
-      "Microphone permission is needed. Please allow it in Safari settings.";
-
+    button.textContent = "Try Again 🎂";
+    document.getElementById("instruction").textContent =
+      "Allow microphone access, or try opening the website in Chrome.";
   }
+});
 
+document.getElementById("next").addEventListener("click", () => {
+  location.href = "#final";
+});
+
+function createHeart() {
+  const heart = document.createElement("div");
+  heart.textContent = Math.random() > 0.5 ? "♥" : "♡";
+  heart.style.cssText =
+    "position:fixed;bottom:-30px;left:"+Math.random()*100+
+    "vw;color:#cf8d99;pointer-events:none;z-index:10;font-size:"+
+    (14+Math.random()*20)+"px;animation:float 7s linear forwards";
+  document.body.appendChild(heart);
+  setTimeout(() => heart.remove(),7000);
 }
 
-
-/* EXTINGUISH THE FLAME */
-
-function extinguishCandle() {
-
-  if (isBlown) return;
-
-  isBlown = true;
-
-  cancelAnimationFrame(animationFrame);
-
-  document.getElementById("flame").classList.add("off");
-
-  document.getElementById("blowText").innerText =
-    "You did it! Your special wish is on its way... 💕";
-
-  document.getElementById("micButton").style.display = "none";
-
-  setTimeout(() => {
-
-    document.getElementById("wishMessage").style.display = "block";
-
-    document.getElementById("blowText").innerText =
-      "May all your dreams come true, my love!";
-
-    document.getElementById("nextButton").style.display =
-      "inline-block";
-
-    for (let i = 0; i < 15; i++) {
-      setTimeout(createHeart, i * 150);
-    }
-
-  }, 900);
-
-  if (microphoneStream) {
-
-    microphoneStream.getTracks().forEach(track => {
-      track.stop();
-    });
-
-  }
-
-  if (audioContext) {
-    audioContext.close();
-  }
-
-}
-
+const style = document.createElement("style");
+style.textContent = "@keyframes float{to{transform:translateY(-110vh) rotate(360deg);opacity:0}}";
+document.head.appendChild(style);
+setInterval(createHeart,900);
 </script>
 
 </body>
